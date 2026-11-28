@@ -1,0 +1,694 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>TBL โรคของการนอนหลับ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky header with 4 tabs, single reading column, tables scroll inside their own box */
+:root{
+  --bg:#f3f5fa;--surface:#ffffff;--surface2:#e8ecf6;--ink:#131a2e;--ink2:#48506d;--line:#d3d9e8;
+  --accent:#3b42b0;--accent-ink:#ffffff;--wake:#a85f08;--wake-bg:#fbefdc;--rem:#0b7a78;--rem-bg:#dcf2f0;
+  --trap:#b3261e;--trap-bg:#fbe7e5;--tip:#1f6b3b;--tip-bg:#e2f3e7;--note:#4a4f8f;--note-bg:#e9eafa;
+  --font:"IBM Plex Sans Thai","Noto Sans Thai","Sarabun",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1020;--surface:#151a30;--surface2:#1d2442;--ink:#e7eaf6;--ink2:#a6aecb;--line:#2b3457;
+  --accent:#939aff;--accent-ink:#0c1020;--wake:#f2ac55;--wake-bg:#33270f;--rem:#52cfc6;--rem-bg:#0f2f31;
+  --trap:#ff8a80;--trap-bg:#3a1a1a;--tip:#7fd49b;--tip-bg:#12301d;--note:#aab0ff;--note-bg:#1f2547;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1020;--surface:#151a30;--surface2:#1d2442;--ink:#e7eaf6;--ink2:#a6aecb;--line:#2b3457;
+  --accent:#939aff;--accent-ink:#0c1020;--wake:#f2ac55;--wake-bg:#33270f;--rem:#52cfc6;--rem-bg:#0f2f31;
+  --trap:#ff8a80;--trap-bg:#3a1a1a;--tip:#7fd49b;--tip-bg:#12301d;--note:#aab0ff;--note-bg:#1f2547;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:900px;margin:0 auto}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+.top-in{max-width:900px;margin:0 auto}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand b{font-size:1.05rem;font-weight:700;letter-spacing:.01em}
+.brand span{font-size:.8rem;color:var(--ink2)}
+nav.tabs{display:flex;gap:4px;margin-top:8px;overflow-x:auto}
+nav.tabs button{flex:1 0 auto;font:inherit;font-weight:600;font-size:.95rem;color:var(--ink2);background:none;border:0;border-bottom:3px solid transparent;
+  padding:10px 14px;cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+section.panel{padding-top:20px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}
+.jump button{font:inherit;font-size:.85rem;background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.jump button:hover{border-color:var(--accent)}
+h1{font-size:1.6rem;line-height:1.3;margin:6px 0 6px;font-weight:700;text-wrap:balance}
+h2{font-size:1.3rem;line-height:1.35;margin:40px 0 10px;font-weight:700;text-wrap:balance;scroll-margin-top:120px}
+h3{font-size:1.08rem;margin:26px 0 6px;font-weight:600;scroll-margin-top:120px}
+h4{font-size:.95rem;margin:18px 0 4px;color:var(--accent);font-weight:600}
+p{margin:8px 0}
+.lead{color:var(--ink2);margin:0 0 14px}
+ul,ol{margin:8px 0;padding-left:1.4em}li{margin:3px 0}
+.en{font-family:var(--font);font-weight:500;color:var(--accent)}
+.mono{font-family:var(--mono);font-size:.88em}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid2>*{min-width:0}
+.co{border-radius:8px;padding:10px 14px;margin:14px 0;border:1px solid var(--line)}
+.co b.t{display:block;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.co.tip{background:var(--tip-bg);color:var(--ink)}.co.tip b.t{color:var(--tip)}
+.co.trap{background:var(--trap-bg)}.co.trap b.t{color:var(--trap)}
+.co.note{background:var(--note-bg)}.co.note b.t{color:var(--note)}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;line-height:1.55}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+.pill{display:inline-block;font-size:.78rem;font-weight:600;padding:1px 9px;border-radius:999px;margin-right:4px;white-space:nowrap}
+.pill.w{background:var(--wake-bg);color:var(--wake)}.pill.r{background:var(--rem-bg);color:var(--rem)}.pill.s{background:var(--note-bg);color:var(--note)}
+.flow{list-style:none;padding:0;margin:8px 0}
+.flow li{position:relative;padding:6px 12px;margin:0 0 14px;background:var(--surface2);border-radius:8px}
+.flow li:not(:last-child)::after{content:"↓";position:absolute;left:14px;bottom:-17px;color:var(--ink2);font-size:.9rem;line-height:1}
+.crit{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:8px 16px;margin:12px 0}
+.crit ol{padding-left:1.6em}.crit p.h{margin:2px 0;font-weight:600}
+.remember{font-weight:600}
+svg text{font-family:var(--font)}
+.chart{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px}
+.cap{font-size:.84rem;color:var(--ink2);margin:6px 0 0}
+dl.gl{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:4px 16px;margin:8px 0}
+dl.gl dt{font-weight:600;color:var(--accent)}dl.gl dd{margin:0}
+@media(max-width:520px){dl.gl{grid-template-columns:1fr}dl.gl dd{margin-bottom:6px}}
+/* quiz */
+.q-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.q-chips label{display:inline-flex;gap:6px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}
+.q-chips input{accent-color:var(--accent)}
+.btn{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:10px 20px;cursor:pointer}
+.btn.alt{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.bar{height:6px;background:var(--surface2);border-radius:99px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--accent);width:0}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{border-color:var(--tip);background:var(--tip-bg)}.opt.bad{border-color:var(--trap);background:var(--trap-bg)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.fb{margin:12px 0;padding:10px 14px;border-radius:8px;background:var(--surface2)}
+.score{font-size:2.2rem;font-weight:700;color:var(--accent);line-height:1.2}
+.tag{font-size:.75rem;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:99px;padding:0 8px}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .25s}}
+</style>
+
+<header class="top"><div class="top-in">
+  <div class="brand"><b>TBL โรคของการนอนหลับ</b><span>รายวิชา 1501 219 ระบบประสาท 2 · ตัวอย่างอ้างอิงจากคู่มือ TBL และสไลด์อาจารย์</span></div>
+  <nav class="tabs" role="tablist" aria-label="หัวข้อ">
+    <button role="tab" id="t-content" aria-controls="p-content" aria-selected="true" data-tab="content">เนื้อหา</button>
+    <button role="tab" id="t-diseases" aria-controls="p-diseases" aria-selected="false" data-tab="diseases">โรค</button>
+    <button role="tab" id="t-drugs" aria-controls="p-drugs" aria-selected="false" data-tab="drugs">ยา</button>
+    <button role="tab" id="t-quiz" aria-controls="p-quiz" aria-selected="false" data-tab="quiz">Quiz</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+
+<!-- ================= TAB 1: CONTENT ================= -->
+<section class="panel" id="p-content" role="tabpanel" aria-labelledby="t-content">
+<h1>พื้นฐาน: นาฬิกาชีวภาพ สวิตช์ตื่น-หลับ และระยะการนอน</h1>
+<p class="lead">อ่านตามลำดับนี้จะเข้าใจง่ายที่สุด: ใครเป็นนาฬิกา → ใครเป็นสวิตช์ → สารเคมีอะไรขับเคลื่อน → สมองเปลี่ยนไปอย่างไรในแต่ละระยะ. หน้านี้เขียนชื่อเต็มของโครงสร้างและยาทุกตัว ส่วนคำย่อที่จำเป็นอยู่ท้ายหน้าในหมวด “คำศัพท์”.</p>
+<div class="jump" data-for="content">
+  <button data-go="c-clock">นาฬิกาชีวภาพ</button><button data-go="c-switch">สวิตช์ตื่น-หลับ</button>
+  <button data-go="c-nt">สารสื่อประสาท</button><button data-go="c-stage">ระยะการนอนและคลื่นไฟฟ้าสมอง</button>
+  <button data-go="c-factor">ปัจจัยที่รบกวนนาฬิกา</button><button data-go="c-gloss">คำศัพท์</button>
+</div>
+
+<div class="card"><b>แผนที่ความคิด (ใช้ตอบโจทย์ TBL)</b>
+<ol class="flow">
+<li><b>แสงสว่าง/ความมืด</b> เป็นสัญญาณจากโลกภายนอก</li>
+<li><b>Suprachiasmatic nucleus</b> (นิวเคลียสในไฮโปทาลามัส) แปลสัญญาณนั้นเป็นเวลา “กลางวัน/กลางคืน”</li>
+<li>สั่งต่อไปยัง <b>pineal gland</b> (หลั่ง melatonin) และ <b>lateral hypothalamic area</b> (หลั่ง orexin)</li>
+<li>ศูนย์ตื่น (<b>reticular activating system</b>) กับศูนย์หลับ (<b>ventrolateral preoptic area</b>) สลับกันเด่น</li>
+<li>สารสื่อประสาทเปลี่ยนไป → สมองเข้า <b>non-rapid eye movement sleep</b> หรือ <b>rapid eye movement sleep</b></li>
+</ol></div>
+
+<h2 id="c-clock">1. นาฬิกาชีวภาพ (circadian rhythm)</h2>
+<p><b>นิยาม:</b> circadian rhythm คือจังหวะวงจรในร่างกายที่ควบคุมการทำงานของระบบต่าง ๆ ซึ่งเปลี่ยนแปลงตลอด 24 ชั่วโมง ได้แก่ วงจรการหลับตื่น การหลั่งฮอร์โมน การกินอาหาร อุณหภูมิกาย ความดันเลือด และการทำงานของอวัยวะต่าง ๆ.</p>
+<p>ชื่อมาจากภาษาละติน <i>circa</i> = ประมาณ และ <i>diem</i> = วัน คือ “ประมาณหนึ่งวัน” (ส่วนเสริมความเข้าใจ ไม่ได้อยู่ในเอกสาร).</p>
+<h3>ตัวควบคุมจังหวะ (pacemaker)</h3>
+<p>ศูนย์กลางอยู่ที่ <span class="en">suprachiasmatic nucleus</span> ในไฮโปทาลามัส (hypothalamus). ทำหน้าที่ให้การทำงานของร่างกายสอดคล้องกับ circadian rhythm และตอบสนองต่อความมืด-ความสว่างรอบตัว. อวัยวะส่วนอื่นมีนาฬิกาย่อยของตัวเองที่เรียกว่า peripheral oscillators ซึ่ง suprachiasmatic nucleus คอยปรับให้ตรงกัน.</p>
+
+<h3>เส้นทางของแสง: กลางวันเทียบกับกลางคืน</h3>
+<div class="grid2">
+<div class="card"><span class="pill w">กลางวัน</span>
+<ol class="flow">
+<li>แสงตกที่จอตา (retina) → เปลี่ยนเป็นศักย์ไฟฟ้า (action potential)</li>
+<li>ส่งต่อตามเส้นประสาท <b>retinohypothalamic tract</b></li>
+<li>กระตุ้น suprachiasmatic nucleus → ร่างกายรับรู้ว่าเป็นเวลากลางวัน</li>
+<li>suprachiasmatic nucleus <b>ยับยั้ง pineal gland</b> → ไม่หลั่ง melatonin → ไม่ง่วง</li>
+<li>และกระตุ้น <b>lateral hypothalamic area</b> → หลั่ง orexin → กระตุ้น reticular activating system → ตื่นตัว</li>
+</ol></div>
+<div class="card"><span class="pill s">กลางคืน</span>
+<ol class="flow">
+<li>ไม่มีแสงมากระตุ้น</li>
+<li>suprachiasmatic nucleus ไม่ส่งสัญญาณไปยับยั้ง pineal gland</li>
+<li>pineal gland <b>หลั่ง melatonin</b> ได้</li>
+<li>ร่างกายรับรู้ว่าเป็นเวลากลางคืน → ง่วงนอน (แม้ไม่ได้ดูนาฬิกา)</li>
+</ol>
+<p class="cap">ที่มา: รูปที่ 1 ในคู่มือ (Bell-Pedersen และคณะ 2005).</p></div>
+</div>
+<div class="co tip"><b class="t">จำให้ได้</b>Melatonin คือ “ฮอร์โมนบอกว่าตอนนี้กลางคืน” ไม่ใช่สารที่บังคับให้หลับโดยตรง. แสง = ปิดการหลั่ง melatonin.</div>
+
+<h2 id="c-switch">2. สวิตช์ตื่น-หลับ (sleep-wake cycle)</h2>
+<p><b>การตื่น</b> คือการมีสติ รู้สึกตัว ตอบสนองต่อสิ่งแวดล้อมได้. <b>การนอนหลับ</b> คือภาวะที่ระดับความรู้ตัวลดลงชั่วคราว การรับรู้และการตอบสนองต่อสิ่งเร้าลดลง แต่ปลุกให้ตื่นได้เมื่อได้รับสิ่งกระตุ้นที่เหมาะสม.</p>
+<div class="tw"><table>
+<thead><tr><th></th><th>ศูนย์ตื่น</th><th>ศูนย์หลับ</th></tr></thead>
+<tbody>
+<tr><td>ตำแหน่ง</td><td>Lateral hypothalamic area (ไฮโปทาลามัสด้านข้าง) ร่วมกับก้านสมอง</td><td>Ventrolateral preoptic area (บริเวณหน้าไฮโปทาลามัส)</td></tr>
+<tr><td>สารที่หลั่ง</td><td>Orexin (หรือ hypocretin)</td><td>GABA (gamma-aminobutyric acid)</td></tr>
+<tr><td>ปลายทาง</td><td>กระตุ้น reticular activating system และสมองส่วนนอก</td><td>ยับยั้ง reticular activating system รวมถึง locus coeruleus (norepinephrine), raphe nuclei (serotonin), tuberomammillary nucleus (histamine)</td></tr>
+<tr><td>ผล</td><td>ตื่นตัว</td><td>ระดับความรู้สึกตัวลดลง → หลับ</td></tr>
+</tbody></table></div>
+<h3>อธิบายด้วยตรรกะ</h3>
+<ul>
+<li>Orexin ไม่ได้ “ทำให้ตื่น” เองทั้งหมด แต่เป็นตัวช่วยให้ <b>ศูนย์ตื่นคงสถานะ</b> โดยส่งแขนงไปยัง cerebral cortex, locus coeruleus, raphe nuclei และ ventral tegmental area.</li>
+<li>ถ้า orexin หาย (เช่น narcolepsy) สวิตช์จะไม่นิ่ง → ง่วงฝืนไม่ได้ และเข้าสู่ REM sleep ผิดจังหวะ. (ส่วนเสริมความเข้าใจ)</li>
+<li>ยาที่ <b>บล็อก</b> orexin (dual orexin receptor antagonists) จึงช่วยให้หลับ และห้ามใช้ในผู้ป่วย narcolepsy.</li>
+</ul>
+
+<h2 id="c-nt">3. สารสื่อประสาทของวงจรหลับ-ตื่น</h2>
+<div class="tw"><table>
+<thead><tr><th>สาร</th><th>สร้างจากไหน</th><th>ส่งไปไหน / ทำอะไร</th><th>ตื่น</th><th>NREM</th><th>REM</th></tr></thead>
+<tbody>
+<tr><td>Norepinephrine</td><td>Locus coeruleus (ก้านสมอง pons ส่วนบน)</td><td>กระตุ้นการตื่นตัว สมาธิ ยับยั้งการนอน</td><td>สูง</td><td>ต่ำ</td><td>ศูนย์</td></tr>
+<tr><td>Acetylcholine</td><td>Mesopontine cholinergic neurons ที่ dorsolateral tegmentum ของ pons</td><td>ส่งไป basal forebrain, thalamus, hypothalamus, reticular formation ฯลฯ. สร้างการตื่นและ <b>สร้าง REM sleep</b> (หยุด NREM เพื่อเข้า REM)</td><td>สูง</td><td>ต่ำ</td><td>สูง</td></tr>
+<tr><td>Histamine</td><td>Tuberomammillary nucleus (ไฮโปทาลามัสส่วนหลัง)</td><td>ส่งไป cortex, cerebellum, spinal cord ทำงานผ่าน <b>H1 receptor (histamine type 1)</b> ร่วมกับเซลล์ cholinergic และ serotonin ในภาวะตื่น</td><td>สูง</td><td>ต่ำ*</td><td>ต่ำ*</td></tr>
+<tr><td>Orexin / Hypocretin</td><td>Lateral hypothalamic area</td><td>มี 2 ชนิด (A และ B). กระตุ้น reticular activating system</td><td>สูง</td><td>ต่ำ*</td><td>ต่ำ*</td></tr>
+<tr><td>Serotonin</td><td>Raphe nuclei (ก้านสมอง)</td><td>ส่งไป hypothalamus, limbic cortex, spinal cord. รักษาความตื่น คุมตึงตัวกล้ามเนื้อ. เกี่ยวกับ NREM sleep. ไม่ทำงานใน REM จึงเกิดการกลอกตาและกล้ามเนื้อกระตุกได้</td><td>สูง</td><td>ลดลง</td><td>ต่ำสุด</td></tr>
+<tr><td>GABA</td><td>Ventrolateral preoptic area</td><td>ยับยั้ง reticular activating system → ระดับความรู้สึกตัวลดลง → เริ่มหลับ</td><td>ต่ำ</td><td>สูง</td><td>—</td></tr>
+<tr><td>Melatonin</td><td>Pineal gland</td><td>บอกร่างกายว่าเป็นกลางคืน (ถูกยับยั้งด้วยแสง)</td><td>ต่ำ</td><td colspan="2">สูงตอนกลางคืน</td></tr>
+</tbody></table></div>
+<p class="cap">* กรอกจากความรู้ทั่วไปเพราะเอกสารไม่ได้ระบุระดับใน NREM/REM ของสารนี้. คอลัมน์ที่เหลือมาจากสไลด์และคู่มือ.</p>
+<div class="co tip"><b class="t">กฎลัด</b>ตื่น = norepinephrine, acetylcholine, histamine, orexin, serotonin. หลับ = GABA (+ melatonin บอกเวลา). <b>Acetylcholine เป็นตัวพิเศษ</b> เพราะสูงทั้งตอนตื่นและตอน REM sleep. Norepinephrine เป็น “ศูนย์” ใน REM sleep.</div>
+<div class="co trap"><b class="t">โยงไปยา</b>ยาแก้แพ้ที่ผ่านเข้าสมองง่วงเพราะบล็อก H1 receptor ในระบบตื่น. ยานอนหลับกลุ่ม benzodiazepine เสริมฤทธิ์ GABA. Dual orexin receptor antagonists บล็อก orexin.</div>
+
+<h2 id="c-stage">4. วงจรการนอนหลับ (sleep cycle) และคลื่นไฟฟ้าสมอง</h2>
+<p>วัดในห้องตรวจการนอน (polysomnography) ด้วย electroencephalography (คลื่นไฟฟ้าสมอง) electromyography (กล้ามเนื้อ) electrooculography (กลอกตา) และเครื่องวัดความดัน/อุณหภูมิ. <b>1 รอบ ≈ 90 นาที, 1 คืน ≈ 4-6 รอบ</b> แบ่งเป็น 2 ส่วนใหญ่: non-rapid eye movement sleep (NREM sleep) และ rapid eye movement sleep (REM sleep).</p>
+<div class="chart"><svg id="hyp" viewBox="0 0 720 280" width="100%" height="auto" role="img" aria-label="กราฟตัวอย่างระยะการนอนตลอดทั้งคืน"></svg></div>
+<p class="cap">ภาพประกอบทั่วไปไม่ใช่ข้อมูลจริง: ช่วงต้นคืนมี slow wave sleep มาก ช่วงท้ายคืน REM sleep ยาวขึ้น.</p>
+
+<div class="tw"><table>
+<thead><tr><th>ระยะ</th><th>เวลาโดยประมาณ (สไลด์)</th><th>คลื่นไฟฟ้าสมอง</th><th>สรีรวิทยา / ปลุก</th></tr></thead>
+<tbody>
+<tr><td>ตื่นเต็มที่</td><td>—</td><td>Beta wave 14-30 Hz</td><td>ตื่นตัว</td></tr>
+<tr><td>ตื่นผ่อนคลายหลับตา</td><td>—</td><td>Alpha wave 8-13 Hz</td><td>สงบ ผ่อนคลาย</td></tr>
+<tr><td>NREM ระยะ 1 (light sleep)</td><td>~10 นาที</td><td>Alpha ลดลง → <b>theta wave</b> (4-7 หรือ 4-8 Hz)</td><td>รอยต่อระหว่างตื่นกับหลับ. กล้ามเนื้อ ความดัน อุณหภูมิเริ่มลดลง</td></tr>
+<tr><td>NREM ระยะ 2</td><td>~15 นาที (ใช้เวลารวมมากสุดทั้งคืน*)</td><td>Theta ไม่สม่ำเสมอ + <b>sleep spindle</b> (12-14 เฮิรตซ์, อาจถึง 15) + <b>K-complex</b> (คลื่นลบสูงแหลม ตามด้วยคลื่นบวกเล็กช้า)</td><td>ตาหยุดกลอก หายใจและชีพจรช้าลง ยังปลุกง่าย</td></tr>
+<tr><td>NREM ระยะ 3 (slow wave sleep)</td><td>~20 นาที</td><td><b>Delta wave</b> (1-3 หรือ &lt;4 Hz) <b>20-50%</b> ของช่วง</td><td>หายใจ ชีพจร ความดัน อุณหภูมิลดลงสม่ำเสมอ. หลั่ง <b>growth hormone</b>. ปลุกยากขึ้น</td></tr>
+<tr><td>NREM ระยะ 4 (slow wave sleep)</td><td>~45 นาที</td><td>Delta wave <b>มากกว่า 50%</b></td><td>หลับลึกที่สุด ปลุกยากที่สุด ต้องใช้เสียงดัง/สัมผัสแรง</td></tr>
+<tr><td>REM sleep</td><td>20-30 นาที</td><td>ความถี่สูง amplitude ต่ำ (fast, low-voltage) คล้ายตอนตื่น มี beta activity</td><td>กลอกตาเร็ว, หายใจ/ชีพจร/ความดัน/อุณหภูมิ <b>เพิ่ม</b>, <b>กล้ามเนื้อลดตึงตัว (paralysis)</b>, ฝัน. ถูกปลุกจะ <b>จำฝันได้</b></td></tr>
+</tbody></table></div>
+<p class="cap">* ข้อความ “ระยะ 2 ใช้เวลามากสุด” เป็นความรู้ทั่วไป. ตัวเลขช่วงความถี่ต่างกันเล็กน้อยระหว่างคู่มือกับสไลด์ ให้ยึดคู่มือ TBL เป็นหลัก (theta 4-7, delta 1-3).</p>
+<div class="co note"><b class="t">REM sleep ถูกเรียกว่า “paradoxical sleep”</b>เพราะสมองตื่น (คลื่นไฟฟ้าเหมือนตื่น) แต่กล้ามเนื้อหลักอ่อนแรง. เป็นที่มาของ cataplexy (ใน narcolepsy) และ REM sleep behavior disorder (ในกรณีที่ atonia หายไป).</div>
+
+<h2 id="c-factor">5. ปัจจัยที่รบกวนนาฬิกาชีวภาพ</h2>
+<div class="grid2">
+<div class="card"><b>ปัจจัยทางพันธุกรรม</b><p>การกลายพันธุ์ของยีนนาฬิกา (clock gene mutations) เช่น <i>CRY1</i> ทำให้เกิดโรคการนอนหลับ (เช่น familial delayed sleep phase disorder).</p></div>
+<div class="card"><b>ปัจจัยสิ่งแวดล้อม</b><ul><li>ทำงานเป็นกะ (shift work)</li><li>กินอาหารกลางคืน (night eating)</li><li>เดินทางข้าม time zone บ่อย ๆ (repeated jet lag)</li><li>จำกัดชั่วโมงนอน (sleep restriction)</li></ul><p>นำไปสู่โรคการนอนหลับ โรคหัวใจและหลอดเลือด และโรคซึมเศร้า.</p></div>
+</div>
+
+<h2 id="c-gloss">6. คำศัพท์และคำย่อที่ใช้ในหน้านี้</h2>
+<dl class="gl">
+<dt>REM</dt><dd>rapid eye movement (การกลอกตาเร็ว)</dd>
+<dt>NREM</dt><dd>non-rapid eye movement</dd>
+<dt>GABA</dt><dd>gamma-aminobutyric acid (สารสื่อประสาทยับยั้ง)</dd>
+<dt>EEG / EMG / EOG</dt><dd>electroencephalography / electromyography / electrooculography</dd>
+<dt>PSG</dt><dd>polysomnography (การตรวจการนอนหลับตลอดคืน)</dd>
+<dt>MSLT</dt><dd>multiple sleep latency test (ตรวจความง่วงตอนกลางวัน)</dd>
+<dt>SOREMP</dt><dd>sleep-onset REM period (เข้าสู่ REM sleep ภายในช่วงแรกของการหลับ)</dd>
+<dt>REM latency</dt><dd>เวลาตั้งแต่เริ่มหลับจนถึง REM sleep ช่วงแรก</dd>
+<dt>Sleep latency</dt><dd>เวลาตั้งแต่ตั้งใจหลับจนหลับจริง</dd>
+<dt>CBT-i</dt><dd>cognitive behavioral therapy for insomnia</dd>
+<dt>DORA</dt><dd>dual orexin receptor antagonist</dd>
+<dt>TCA</dt><dd>tricyclic antidepressant</dd>
+<dt>SSRI</dt><dd>selective serotonin reuptake inhibitor</dd>
+<dt>MAOI</dt><dd>monoamine oxidase inhibitor</dd>
+<dt>RLS / PLMD</dt><dd>restless legs syndrome / periodic limb movement disorder</dd>
+<dt>RBD</dt><dd>REM sleep behavior disorder</dd>
+<dt>BPH</dt><dd>benign prostatic hyperplasia (ต่อมลูกหมากโต)</dd>
+</dl>
+</section>
+
+<!-- ================= TAB 2: DISEASES ================= -->
+<section class="panel" id="p-diseases" role="tabpanel" aria-labelledby="t-diseases" hidden>
+<h1>โรคของการนอนหลับที่สำคัญ</h1>
+<p class="lead">แต่ละโรคอธิบายตามลำดับเดียวกัน: สาเหตุ → อาการ → เกณฑ์วินิจฉัย → การดูแลรักษา เหมาะกับการตอบโจทย์ case ใน TBL.</p>
+<div class="jump" data-for="diseases">
+  <button data-go="d-over">ภาพรวม</button><button data-go="d-narc">Narcolepsy</button><button data-go="d-insom">Insomnia</button>
+  <button data-go="d-para">Parasomnia</button><button data-go="d-move">ขากระตุก/ขยับ</button><button data-go="d-circ">Circadian disorders</button><button data-go="d-clue">เบาะแสในโจทย์</button>
+</div>
+
+<h2 id="d-over">ภาพรวม 5 กลุ่มโรค</h2>
+<div class="tw"><table>
+<thead><tr><th>กลุ่ม</th><th>โรค</th><th>ปัญหาหลัก</th></tr></thead>
+<tbody>
+<tr><td>Narcolepsy</td><td>Narcolepsy type 1 และ 2</td><td>ง่วงมากกลางวัน + REM sleep แทรกผิดเวลา</td></tr>
+<tr><td>Parasomnia</td><td>NREM: sleepwalking, sleep terrors<br>REM: nightmare disorder, REM sleep behavior disorder</td><td>พฤติกรรม/ประสบการณ์ผิดปกติขณะหลับ</td></tr>
+<tr><td>Insomnia disorder</td><td>Insomnia disorder</td><td>หลับยาก หลับไม่ต่อเนื่อง ตื่นเช้าเกินไป</td></tr>
+<tr><td>Sleep-related movement disorders</td><td>Restless legs syndrome, periodic limb movement disorder</td><td>ขาขยับรบกวนการนอน</td></tr>
+<tr><td>Circadian rhythm sleep-wake disorders</td><td>Advanced / Delayed sleep phase, Shift work, Jet lag</td><td>นาฬิกาชีวภาพไม่ตรงกับเวลาที่ต้องการ</td></tr>
+</tbody></table></div>
+
+<h2 id="d-narc">1. โรคคลมหลับ (Narcolepsy)</h2>
+<p>โรคทางระบบประสาทที่สมองควบคุมวงจรหลับ-ตื่นตามปกติไม่ได้ ทำให้ง่วงอย่างรุนแรงเป็นระยะ ๆ และฝืนความง่วงไม่ได้ มักเริ่มในวัยรุ่น.</p>
+<h3>สาเหตุ</h3>
+<ul>
+<li>ผลิต <b>hypocretin-1 (orexin) ลดลง</b> (type 1 พบความเสียหายที่ไฮโปทาลามัส).</li>
+<li>กลไก: ข้ามขั้นตอนใน sleep cycle จากตื่นเข้าสู่ REM sleep เร็วเกินไป. ใน polysomnography พบ <b>REM latency สั้น</b> (นับจากเริ่มหลับถึง REM sleep แรก) และ sleep latency สั้น. บางรายหลับแล้ว EEG เข้า REM sleep ทันที = <b>sleep-onset REM period</b>.</li>
+<li>กล้ามเนื้อหายตึงตัวแบบ REM แต่ผู้ป่วยยังรู้ตัว = <b>cataplexy</b>.</li>
+</ul>
+<h3>อาการ (classic tetrad)</h3>
+<div class="tw"><table><thead><tr><th>อาการ</th><th>ลักษณะ</th></tr></thead><tbody>
+<tr><td>ง่วงฝืนไม่ได้ (excessive daytime sleepiness)</td><td>อาการหลัก เกิดซ้ำเวลาเดิมในแต่ละวัน</td></tr>
+<tr><td>Cataplexy</td><td>กล้ามเนื้ออ่อนแรงฉับพลัน กระตุ้นด้วยอารมณ์ (หัวเราะ ตื่นเต้น) <b>ระดับความรู้สึกตัวยังดีอยู่</b> เฉพาะ type 1</td></tr>
+<tr><td>Sleep paralysis (ผีอำ)</td><td>ขยับไม่ได้ชั่วคราวตอนใกล้หลับหรือตื่น</td></tr>
+<tr><td>Hypnagogic / hypnopompic hallucination</td><td>เห็นภาพ/ได้ยินคล้ายฝัน ตอนใกล้หลับ (hypnagogic) หรือใกล้ตื่น (hypnopompic)</td></tr>
+</tbody></table></div>
+<h3>เกณฑ์วินิจฉัย (DSM-5-TR ตามคู่มือ)</h3>
+<div class="crit">
+<p class="h">A. ต้องการนอนจนฝืนไม่ได้ ต้องงีบ/หลับ เกิดอย่างน้อย <b>3 วันต่อสัปดาห์</b> นาน <b>อย่างน้อย 3 เดือน</b></p>
+<p class="h">B. มีอย่างน้อย 1 ข้อ:</p>
+<ol>
+<li>Cataplexy ที่เกิดอย่างน้อย 2-3 ครั้งต่อเดือน: (a) ผู้ป่วยนาน ๆ: กล้ามเนื้ออ่อนแรงเร็วช่วงสั้น ๆ (วินาที-นาที) หลังหัวเราะ/อารมณ์รุนแรง และรู้ตัว; (b) เด็กหรือเริ่มเป็นไม่เกิน 6 เดือน: แสยะยิ้ม หน้าตาบูดเบี้ยว อ้าปาก แลบลิ้นโดยไม่มีตัวกระตุ้นชัดเจน</li>
+<li>ตรวจพบระดับ <b>hypocretin-1</b> ในน้ำไขสันหลังต่ำ (เกณฑ์มาตรฐานภายนอกคือ ≤110 pg/mL ไม่ได้ระบุในคู่มือ)</li>
+<li>Polysomnography: <b>REM latency ≤ 15 นาที</b> หรือ <b>multiple sleep latency test</b>: sleep latency เฉลี่ย <b>≤ 8 นาที</b> และพบ REM sleep onset <b>ตั้งแต่ 2 ครั้งขึ้นไป</b></li>
+</ol></div>
+<h3>การดูแลรักษา</h3>
+<ol>
+<li>ให้ความรู้ผู้ป่วยและญาติ เพราะง่วงและกล้ามเนื้ออ่อนแรงฉับพลันเสี่ยงอุบัติเหตุ (ขับรถ ปีนที่สูง).</li>
+<li>ปรับพฤติกรรม: งีบกลางวันตามเวลา 15-30 นาที.</li>
+<li>ยา: <b>CNS stimulants</b> (modafinil, methylphenidate) ลดง่วง; <b>imipramine หรือ fluoxetine</b> ลด cataplexy.</li>
+</ol>
+
+<h2 id="d-insom">2. โรคนอนไม่หลับ (Insomnia disorder)</h2>
+<h3>สาเหตุ / ปัจจัยที่เกี่ยวข้อง</h3>
+<p>อาชีพทำงานเป็นกะ อายุ จำนวนและความรุนแรงของโรคประจำตัว โรคระบบประสาทและจิตเวช (วิตกกังวล ซึมเศร้า). วงจรอุบาทว์: กังวลว่านอนไม่หลับ → พยายามนอนให้หลับ → ยิ่งตื่นตัว (conditioned arousal). พฤติกรรมที่ทำให้แย่ลง: อยู่บนเตียงนาน ดูนาฬิกาบ่อย โยงเวลานอนกับความกังวล.</p>
+<h3>อาการ</h3>
+<ul><li><b>Initial insomnia</b> หลับยาก</li><li><b>Middle insomnia</b> หลับแล้วตื่นบ่อย</li><li><b>Terminal insomnia</b> ตื่นเช้ามืดแล้วหลับต่อไม่ได้</li><li>ง่วงกลางวัน แต่ “หลับได้ง่าย” เมื่อไม่ได้ตั้งใจหลับ เช่น อ่านหนังสือ ดูโทรทัศน์; รู้สึกอ่อนเพลีย ไม่สดชื่น สมาธิลดลง กังวลว่าจะนอนไม่หลับ</li></ul>
+<h3>เกณฑ์วินิจฉัย (ตามคู่มือ)</h3>
+<div class="crit"><ol type="A">
+<li>ปริมาณหรือคุณภาพการนอนไม่เป็นที่พอใจ อย่างน้อย 1 อาการ: หลับยาก / ตื่นบ่อยหลับต่อยาก / ตื่นเช้าเกินไปแล้วหลับต่อไม่ได้</li>
+<li>ทำให้เกิดปัญหาสำคัญ เช่น บกพร่องในหน้าที่การงานหรือการเรียน</li>
+<li>เกิดอย่างน้อย <b>3 วันต่อสัปดาห์</b></li>
+<li>เกิดต่อเนื่องอย่างน้อย <b>3 เดือน</b></li>
+<li>เกิดแม้สภาพแวดล้อมเอื้อต่อการนอน</li>
+<li>ไม่ได้เกิดในบริบทของโรคการนอนหลับอื่น</li>
+<li>ไม่ได้เกิดจากสารหรือยา</li>
+<li>โรคทางกายหรือจิตเวชที่ร่วมต้องไม่อธิบายอาการได้ทั้งหมด</li>
+</ol></div>
+<h3>แบบจำลองสองกระบวนการ (two-process model)</h3>
+<div class="grid2">
+<div class="card"><b>Process S (sleep homeostasis)</b><p>แรงกดดันการนอนที่สะสมมากขึ้นเมื่อตื่นนาน และลดลงเมื่อหลับ.</p></div>
+<div class="card"><b>Process C (circadian)</b><p>สัญญาณจากนาฬิกา suprachiasmatic nucleus ที่ขึ้นลงตามเวลาของวัน.</p></div>
+</div>
+<p class="cap">สไลด์แสดงเพียงชื่อและกราฟ คำอธิบายข้างบนเป็นส่วนเสริมจากแบบจำลองมาตรฐาน: ปกติเราหลับง่ายเมื่อแรงกดดันการนอนสูงและสัญญาณตื่นจากนาฬิกาลดลง.</p>
+<h3>การรักษา</h3>
+<ul>
+<li><b>Gold standard: cognitive behavioral therapy for insomnia</b> ประกอบด้วย 5 ส่วน (ตามสไลด์):</li></ul>
+<div class="tw"><table><thead><tr><th>เทคนิค</th><th>ทำอย่างไร</th><th>แก้ปัญหาอะไร</th></tr></thead><tbody>
+<tr><td>Sleep hygiene education</td><td>ทบทวนอาหาร การออกกำลังกาย แอลกอฮอล์ สิ่งแวดล้อม เวลานอน-ตื่นสม่ำเสมอ ผลเสียของงีบนาน</td><td>พฤติกรรมที่ขัดขวางการนอน</td></tr>
+<tr><td>Stimulus control</td><td>ขึ้นเตียงเมื่อง่วงเท่านั้น ลุกจากเตียงถ้านอนไม่หลับ เลิกกิจกรรมที่ขัดการนอน (ดูทีวีบนเตียง)</td><td>การเชื่อมโยง “เตียง = ตื่น”</td></tr>
+<tr><td>Sleep restriction</td><td>ลดเวลาบนเตียงให้เท่าเวลานอนจริง</td><td>การนอนขาดช่วงจากอยู่บนเตียงนานเกิน</td></tr>
+<tr><td>Relaxation</td><td>ผ่อนคลายกล้ามเนื้อ จินตนาการ สมาธิ</td><td>ภาวะตื่นตัวเกิน (hyperarousal)</td></tr>
+<tr><td>Cognitive</td><td>แก้ความเชื่อผิด ๆ เกี่ยวกับการนอนไม่หลับ</td><td>ความคิดที่ทำให้ปัญหาเรื้อรัง</td></tr>
+</tbody></table></div>
+<h4>สุขอนามัยการนอน (sleep hygiene) ตามคู่มือ</h4>
+<div class="tw"><table><thead><tr><th>หมวด</th><th>ควรทำ / ไม่ควรทำ</th></tr></thead><tbody>
+<tr><td>เวลา</td><td>เข้านอนและตื่นตรงเวลาเสมอ ทั้งวันธรรมดาและวันหยุด. งีบได้ไม่เกิน 20 นาที และไม่งีบหลังบ่ายสามโมง</td></tr>
+<tr><td>สารและอาหาร</td><td>เลี่ยงชา กาแฟ คาเฟอีน อย่างน้อย 4-6 ชั่วโมงก่อนนอน. เลี่ยงยากระตุ้นระบบประสาทช่วงเย็น. งดอาหารมื้อหนักก่อนนอน (อย่างน้อย 4 ชั่วโมง) และไม่ดื่มน้ำมาก ไม่เกิน 1 แก้วก่อนนอน แล้วปัสสาวะก่อนเข้านอน. เลี่ยงแอลกอฮอล์ (ช่วยให้หลับเร็วแต่คุณภาพนอนแย่ ควรดื่มห่างอย่างน้อย 4 ชั่วโมง)</td></tr>
+<tr><td>ออกกำลังกาย</td><td>สม่ำเสมอ ช่วงเช้าเหมาะที่สุด ไม่ควรออกกำลังใกล้เวลานอน (คู่มือเขียน 2 ชั่วโมงในหน้าสรุป และ 4-6 ชั่วโมงในหน้าก่อนหน้า)</td></tr>
+<tr><td>ห้องนอน</td><td>เงียบ สบาย ปลอดภัย อากาศถ่ายเท ไม่ร้อน/เย็นเกินไป ปิดไฟ. เตียงมีไว้สำหรับนอนและกิจกรรมทางเพศเท่านั้น</td></tr>
+<tr><td>ก่อนนอน</td><td>ก่อนนอน 1 ชั่วโมงผ่อนคลาย (ฟังเพลง อ่านหนังสือ นั่งสมาธิ). เลี่ยงอินเทอร์เน็ต เกม โทรทัศน์ที่ตื่นเต้น. เลี่ยงแสงจ้าตอนเย็น รับแสงตอนเช้า</td></tr>
+<tr><td>ระหว่างนอน</td><td>อย่าดูนาฬิกาบ่อย. ถ้านอนไม่หลับเกิน 20 นาที ลุกไปทำกิจกรรมเบา ๆ แล้วกลับมาใหม่</td></tr>
+</tbody></table></div>
+<p>ยา: ใช้ระยะสั้น ไม่เกิน 2-4 สัปดาห์ (ดูแท็บ “ยา”).</p>
+
+<h2 id="d-para">3. Parasomnias</h2>
+<p>กลุ่มโรคที่มีพฤติกรรมหรือการรับรู้ผิดปกติระหว่างการนอนหลับ. แบ่ง 2 ขั้วตามระยะการนอนที่เกิด.</p>
+<div class="tw"><table><thead><tr><th></th><th>Sleepwalking</th><th>Sleep terrors</th><th>Nightmare disorder</th><th>REM sleep behavior disorder</th></tr></thead><tbody>
+<tr><td>ระยะที่เกิด</td><td>NREM ระยะ 3-4</td><td>NREM ระยะ 3-4</td><td>REM sleep</td><td>REM sleep</td></tr>
+<tr><td>ช่วงของคืน</td><td>1 ใน 3 แรกของคืน</td><td>1 ใน 3 แรกของคืน</td><td>ครึ่งหลังของคืน</td><td>ครึ่งหลังของคืน (หลังหลับ ≥ 90 นาที)</td></tr>
+<tr><td>อายุที่พบ</td><td>เด็ก 4-8 ปี (คู่มือ) สไลด์ 4-12 ปี</td><td>เด็ก 4-12 ปี (คู่มือ) สไลด์ 1.5-10 ปี</td><td>ทุกวัย</td><td>ผู้ใหญ่ มักสูงอายุ</td></tr>
+<tr><td>ลักษณะ</td><td>เดิน/ทำกิจกรรมนอกเตียง ตาลืม สีหน้าเหม่อ</td><td>ลุกพร้อมกรีดร้อง กลัวมาก ใจสั่น เหงื่อแตก รูม่านตาขยาย หายใจเร็ว</td><td>ฝันร้ายต่อเนื่อง กลัว เศร้า โกรธ</td><td>ตะโกน กระโจน ต่อย ทำร้ายคนข้าง ๆ ตามความฝัน</td></tr>
+<tr><td>ตื่นแล้ว</td><td>มึนงง จำไม่ได้</td><td>มึนงง จำไม่ได้</td><td>ตื่นเต็มที่ <b>จำฝันได้</b></td><td>ตื่นเต็มที่ <b>จำฝันได้</b></td></tr>
+<tr><td>ตอบสนองการปลุก</td><td>ปลุกยาก ถ้าปลุกแรงอาจก้าวร้าว</td><td>ปลุกยาก/ไม่ตอบสนองการกอด</td><td>ปลุกง่าย</td><td>ปลุกง่าย</td></tr>
+</tbody></table></div>
+<div class="co trap"><b class="t">ข้อสอบชอบหลอก</b>ดู 2 อย่าง: (1) ตอนไหนของคืน (2) ตื่นแล้ว “จำได้ไหม”. จำไม่ได้ + ต้นคืน = NREM. จำได้ + ปลายคืน = REM.</div>
+
+<h3>3.1 NREM sleep arousal disorders (sleepwalking และ sleep terrors)</h3>
+<p><b>สาเหตุ:</b> สมองบางส่วนไม่เข้าสู่วงจรการนอนหลับพร้อมส่วนอื่น เช่น motor cortex หรือ amygdala ทำงานมาก ในขณะที่ส่วนอื่นหลับแล้ว → เคลื่อนไหวและอารมณ์รุนแรงขณะหลับอยู่. ในเด็กอาจเพราะสมองส่วนควบคุมการหลับ-ตื่นยังพัฒนาไม่เต็มที่.</p>
+<p><b>ตัวกระตุ้น:</b> แอลกอฮอล์ อดนอน ยานอนหลับ non-benzodiazepine เช่น zolpidem, การเจ็บป่วย (ไข้ ติดเชื้อ), พันธุกรรม (ประวัติครอบครัว).</p>
+<p><b>อาการ:</b> ตื่นขึ้นกลางคืนช่วงต้นคืนด้วยพฤติกรรมผิดปกติ ทั้งที่อยู่ใน NREM ระยะ 3-4. <b>Sleepwalking</b>: ลุกเดิน ทำกิจกรรม เช่น เข้าห้องน้ำ ทำความสะอาดบ้าน ตาลืมแต่เหม่อ ไม่ตอบสนองต่อคน หายเองเมื่อโตขึ้น. <b>Sleep terrors</b>: ตื่นขึ้นด้วยความหวาดกลัว กรีดร้อง autonomic hyperactivity (เหงื่อแตก ใจสั่น หายใจเร็ว รูม่านตาขยาย) นาน 5-15 นาที ไม่เกิน 30 นาที (สไลด์ 30 วินาที-30 นาที).</p>
+<div class="crit"><p class="h">เกณฑ์วินิจฉัย (ย่อ)</p><ol type="A">
+<li>ตื่นไม่เต็มที่ ช่วงแรกของคืน: sleepwalking = ลุกเดินออกจากเตียง ตาลืม หลับตาได้ สีหน้าเหม่อ ไม่ตอบสนองเสียงเรียก; sleep terrors = ลุกพร้อมแสดงความกลัวมาก กรีดร้อง ใจเต้นเร็ว หายใจหอบ เหงื่อแตก ไม่ตอบสนองการปลอบ</li>
+<li>จำความฝันไม่ได้ หรือได้เพียงเล็กน้อย</li><li>หลงลืมเหตุการณ์ (amnesia)</li><li>บกพร่องในชีวิตประจำวัน</li><li>ไม่ได้เกิดจากยาหรือสารเสพติด</li><li>ไม่ได้เกิดจากโรคกายหรือจิตเวชอื่น</li></ol></div>
+<p><b>การรักษา:</b> เน้นให้คำแนะนำ.</p>
+<ul>
+<li>เลี่ยงตัวกระตุ้น (อดนอน แอลกอฮอล์ ยา) และให้คำแนะนำด้านความปลอดภัย: นอนชั้นล่าง เก็บของมีคม ปิดล็อกประตูหน้าต่าง.</li>
+<li><b>Sleepwalking:</b> พาผู้ป่วยเดินกลับเตียงอย่างนุ่มนวล ไม่ควรปลุกแรง เพราะอาจก้าวร้าว (สับสนว่าคนปลุกเป็นผู้ร้าย).</li>
+<li><b>Sleep terrors:</b> สังเกตเวลาที่เกิดบ่อย แล้วปลุกก่อนเกิดอาการ <b>15-30 นาที ทุกวัน ต่อเนื่อง 2-4 สัปดาห์</b> หรือจนหาย.</li>
+<li>ยา (กรณีรุนแรง): benzodiazepine เช่น clonazepam 0.25-2 mg หรือ diazepam 5-10 mg หรือ tricyclic antidepressants เช่น amitriptyline 10-75 mg, imipramine 25-75 mg ก่อนนอน.</li>
+</ul>
+
+<h3>3.2 Nightmare disorder</h3>
+<p><b>สาเหตุ/ปัจจัย:</b> คล้าย NREM arousal; พบมากในคนวิตกกังวลสูง หรือ posttraumatic stress disorder; ยาบางชนิดกระตุ้นฝันร้าย: <b>SSRIs, beta blocker, calcium channel blocker, L-dopa</b>; แอลกอฮอล์และสารเสพติด; อดนอน.</p>
+<p><b>อาการ:</b> ฝันร้ายจนสะดุ้งตื่น จำความฝันได้ (มักเกี่ยวกับภัยคุกคาม ความอยู่รอด ความปลอดภัย) อาจร้องไห้ เศร้า กลัว โกรธ. ตื่นแล้วรู้ตัวเร็ว ตื่นดี เกิดใน REM sleep ช่วงครึ่งหลังของคืน. คุณภาพการนอนลดลง ไม่สดชื่น สมาธิลดลงช่วงกลางวัน.</p>
+<div class="crit"><p class="h">เกณฑ์วินิจฉัย (ย่อ)</p><ol type="A"><li>ฝันร้ายซ้ำ ๆ เรื่องหนีเอาชีวิตรอด/ความปลอดภัย/ถูกทำร้าย ทำให้ไม่สบายใจมาก มักเกิดครึ่งหลังของคืน จำได้</li><li>ตื่นแล้วรู้สึกตัวเร็ว ตื่นดี ไม่สับสน</li><li>บกพร่องในชีวิตประจำวัน</li><li>ไม่ได้เกิดจากสารเสพติด</li><li>ไม่ได้เกิดจากโรคกายหรือจิตเวชอื่น</li></ol></div>
+<p><b>การรักษา:</b> เลี่ยงตัวกระตุ้นเหมือน NREM arousal (อดนอน เครียด แอลกอฮอล์ ยาบางชนิด), เลี่ยงการดูสื่อตื่นเต้นก่อนนอน, <b>imagery rehearsal therapy</b> (จินตนาการให้ฝันร้ายจบแบบดี ๆ). ยา: คู่มือ = benzodiazepine และ TCAs; <b>สไลด์ = prazosin 1-3 mg/วัน</b> (กรณีร่วมกับ posttraumatic stress disorder อาจใช้ atypical antipsychotic), อื่น ๆ nitrazepam, triazolam; <b>ไม่แนะนำ clonazepam และ venlafaxine</b>.</p>
+<div class="co note"><b class="t">คู่มือกับสไลด์ไม่ตรงกัน</b>ยาของ nightmare: คู่มือ TBL บอก benzodiazepine + TCAs แต่สไลด์ Dr. Phraeophan บอก prazosin เป็นตัวแรก. ถ้าโจทย์ระบุ “ตามคู่มือ” ใช้คู่มือ; ถ้าโจทย์ถามยาลดฝันร้ายจาก posttraumatic stress disorder ให้นึกถึง prazosin ด้วย.</div>
+
+<h3>3.3 REM sleep behavior disorder</h3>
+<p><b>สาเหตุ:</b> สมองไม่สามารถทำให้เกิด <b>muscle atonia (กล้ามเนื้ออัมพาตชั่วคราว) ใน REM sleep</b> ตามปกติ → ผู้ป่วย “แสดงตามความฝัน”. สัมพันธ์กับกลุ่ม <b>synucleinopathy</b>: Parkinson's disease, neurocognitive disorder due to Lewy bodies, multiple system atrophy (มี synuclein สะสมที่ก้านสมองใกล้ paramedian pontine reticular formation ตามคู่มือ หรือ <b>sublaterodorsal nucleus</b> ใน dorsal pons ตามสไลด์). อาจเป็นอาการนำของโรคเหล่านี้.</p>
+<p><b>อาการ:</b> ส่งเสียง ร้อง กระโจนจากเตียง ทำร้ายคู่นอนโดยไม่รู้ตัว บาดเจ็บรุนแรงได้ เกิดหลังหลับ ≥ 90 นาที หรือครึ่งหลังของคืน ไม่เกิดตอนงีบกลางวัน. ตื่นแล้วจำเรื่องราวในฝันได้ ตื่นเต็มที่ไม่มึนงง.</p>
+<div class="crit"><p class="h">เกณฑ์วินิจฉัย (ย่อ)</p><ol type="A"><li>ตื่นขณะนอนแล้วส่งเสียง/พฤติกรรมที่ซับซ้อน</li><li>เกิดใน REM sleep (หลังหลับ ≥ 90 นาที / ครึ่งหลังของคืน)</li><li>ตื่นแล้วรู้สึกตัวเร็ว ตื่นดี</li><li>อย่างน้อย 1 ข้อ: <b>polysomnography พบ REM sleep ที่กล้ามเนื้อยังมีความตึงตัว (ไม่มี atonia)</b> หรือสัมพันธ์กับ synucleinopathy</li><li>ปัญหาชีวิตประจำวัน</li><li>ไม่ใช่จากยา/สาร</li><li>ไม่ใช่จากโรคกายหรือจิตเวชอื่น</li></ol></div>
+<p><b>การรักษา:</b> ให้คำแนะนำเรื่องความปลอดภัย (ย้ายสิ่งของอันตราย นอนแยกคนอื่น) และตัวกระตุ้น. ยา: <b>clonazepam 0.25-2 mg</b> (สไลด์ 0.5-2 mg/วัน), <b>melatonin 3-12 mg</b> (สไลด์), levodopa ในผู้ป่วย Parkinson's disease; อื่น ๆ lorazepam, zolpidem, agomelatine (สไลด์).</p>
+<div class="co trap"><b class="t">กับดักสำคัญ</b><b>TCAs, fluoxetine, venlafaxine อาจทำให้ RBD แย่ลง</b> ทั้งที่ TCAs ใช้รักษา NREM parasomnia ได้. อย่าสลับกัน.</div>
+
+<h2 id="d-move">4. Sleep-related movement disorders</h2>
+<h3>Restless legs syndrome</h3>
+<p>จำ <b>URGE</b>: <b>U</b>rge to move legs มักมีความรู้สึกไม่สบายที่ขาอธิบายยาก • <b>R</b>est ตอนพักอาการแย่ลง • <b>G</b>etting active ขยับแล้วดีขึ้นชั่วคราว • <b>E</b>vening ตอนเย็น/กลางคืนแย่ลง.</p>
+<p><b>กระตุ้น/สาเหตุ:</b> ตั้งครรภ์ คาเฟอีน แอลกอฮอล์ ยาบางชนิดโดยเฉพาะ antipsychotic รุ่นแรก เช่น haloperidol; ขาดธาตุเหล็กและ folate.</p>
+<p><b>รักษา:</b> แก้สาเหตุ (เสริมธาตุเหล็ก/folate) เลี่ยงคาเฟอีน แอลกอฮอล์ ยาที่กระตุ้น นวด แช่น้ำอุ่น ประคบร้อน/เย็น. ยา: <b>dopamine agonist</b> (ropinirole, pramipexole), <b>anti-epileptic</b> (gabapentin), <b>benzodiazepine</b> (clonazepam).</p>
+<h3>Periodic limb movement disorder</h3>
+<p>การเคลื่อนไหวของแขนขา (มักขา) แบบสั้น ซ้ำ ๆ เป็นแบบแผน ไม่ใช่ลมชัก <b>ขณะหลับ</b> มักตามด้วยการตื่นสั้น ๆ ทำให้โครงสร้างการนอนแย่ลง. พบมากขึ้นตามอายุ และสัมพันธ์กับขาด folate โรคไต โลหิตจาง และยา antidepressant. รักษาเช่นเดียวกัน: แก้สาเหตุ เลี่ยงตัวกระตุ้น ยา clonazepam.</p>
+<div class="tw"><table><thead><tr><th></th><th>Restless legs syndrome</th><th>Periodic limb movement disorder</th></tr></thead><tbody>
+<tr><td>เวลาที่เกิด</td><td>ตอนตื่น ช่วงพักเย็น/กลางคืน</td><td>ตอนหลับ</td></tr>
+<tr><td>ผู้ป่วยรู้ตัวไหม</td><td>รู้สึกอยากขยับขา บอกอาการได้</td><td>มักไม่รู้ตัว ผู้ร่วมห้อง/การตรวจการนอนพบ</td></tr>
+<tr><td>ยาที่ใช้ได้</td><td>Dopamine agonist, gabapentin, clonazepam</td><td>Clonazepam (+แก้สาเหตุ)</td></tr>
+</tbody></table></div>
+
+<h2 id="d-circ">5. Circadian rhythm sleep-wake disorders</h2>
+<div class="tw"><table><thead><tr><th>โรค</th><th>นาฬิกาอยู่ที่</th><th>ลักษณะ</th><th>พบใน</th></tr></thead><tbody>
+<tr><td>Advanced sleep phase disorder (“early birds”)</td><td>เลื่อนไป<b>เร็ว</b>กว่าปกติ</td><td>ง่วงตอนเย็น อยากนอนเร็ว ตื่นเช้ามาก ตื่นตัวสุดช่วงเช้ามืด</td><td>ผู้สูงอายุ 5-30% ของคนอายุ &gt; 65 ปี</td></tr>
+<tr><td>Delayed sleep phase disorder (“night owls”)</td><td>เลื่อนไป<b>ช้า</b>กว่าที่ต้องการ</td><td>ตื่นตัวตอนเย็น-ดึก นอนดึก ตื่นเช้ายากและเพลีย</td><td>วัยรุ่น (<i>CRY1</i> mutation ในครอบครัว)</td></tr>
+<tr><td>Shift work disorder</td><td>สลับกะ</td><td>นอนไม่หลับมากตอนพยายามนอน และง่วงมากตอนต้องตื่น. จุดต่ำของวงจรอยู่ที่ <b>03.00-05.00 น.</b> จึงเกิดอุบัติเหตุขนส่ง/อุตสาหกรรม. ยิ่งสลับกะบ่อยยิ่งแย่</td><td>5-10% ของคนทำงานเป็นกะ</td></tr>
+<tr><td>Jet lag type</td><td>ข้ามเขตเวลา &gt; 1-2 เขต</td><td>เกิด phase advance หรือ phase delay ตามทิศทางการเดินทาง. ปรับได้ 1-2 เขตเวลา/วัน ดังนั้น 8 ชั่วโมงใช้ ≥ 4 วัน</td><td>ผู้เดินทาง</td></tr>
+</tbody></table></div>
+<div class="co tip"><b class="t">เหตุผลที่ jet lag ต่างกันตามทิศ</b>บินไปทาง<b>ตะวันออก</b> ต้องเข้านอนเร็วขึ้น (phase advance) → <b>night owls</b> ปรับยาก. บินไปทาง<b>ตะวันตก</b> ต้องนอนดึกขึ้น (phase delay) → <b>early birds</b> ปรับยาก.</div>
+<h3>การรักษา</h3>
+<ul><li><b>Sleep hygiene</b></li><li><b>Chronotherapy:</b> เลื่อนเวลานอนทีละ 1-2 ชั่วโมงต่อวัน จนตรงกับตารางที่ต้องการ</li><li><b>Phototherapy:</b> แสงจ้า มากกว่า 10,000 lux (ปรับจังหวะชีวภาพ)</li><li><b>Melatonin</b></li></ul>
+
+<h2 id="d-clue">6. เบาะแสในโจทย์ → โรค</h2>
+<div class="tw"><table><thead><tr><th>เบาะแส</th><th>นึกถึง</th></tr></thead><tbody>
+<tr><td>ง่วงฝืนไม่ได้ + ล้มกะทันหันเวลาหัวเราะ (รู้ตัวดี)</td><td>Narcolepsy (cataplexy) → hypocretin ต่ำ</td></tr>
+<tr><td>เด็กกรีดร้อง ตาเบิก เหงื่อแตกต้นคืน เช้าไม่จำ</td><td>Sleep terrors (NREM)</td></tr>
+<tr><td>เด็กเดินในบ้านต้นคืน ตาลืม เช้าไม่จำ</td><td>Sleepwalking (NREM)</td></tr>
+<tr><td>ผู้สูงอายุต่อย/ตะโกนครึ่งหลังของคืน จำฝันได้</td><td>REM sleep behavior disorder → ติดตาม Parkinson's disease / Lewy body</td></tr>
+<tr><td>ตื่นจากฝันร้ายกลัว ตาสว่างทันที จำฝันได้</td><td>Nightmare disorder</td></tr>
+<tr><td>ขาไม่สบายตอนเย็น ขยับแล้วดีขึ้น ตั้งครรภ์/ขาดเหล็ก</td><td>Restless legs syndrome</td></tr>
+<tr><td>วัยรุ่นหลับไม่ลง ตี 3 ตื่นไม่ไหว ไปโรงเรียนเช้า</td><td>Delayed sleep phase disorder</td></tr>
+<tr><td>ผู้สูงอายุง่วงหัวค่ำ ตื่นตี 3</td><td>Advanced sleep phase disorder</td></tr>
+<tr><td>พยาบาลสลับกะ ง่วงตี 4 ขับรถกลับบ้านเฉี่ยว</td><td>Shift work disorder</td></tr>
+<tr><td>≥ 3 คืน/สัปดาห์ ≥ 3 เดือน หลับยาก/ตื่นบ่อย/ตื่นเช้าเกิน</td><td>Insomnia disorder → cognitive behavioral therapy for insomnia</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ================= TAB 3: DRUGS ================= -->
+<section class="panel" id="p-drugs" role="tabpanel" aria-labelledby="t-drugs" hidden>
+<h1>ยาที่ใช้ในโรคการนอนหลับ</h1>
+<p class="lead">ยานอนหลับ (hypnotics) ไม่ใช่ยาหลักในบัญชียาหลักแห่งชาติ เพราะควรรักษาที่ต้นเหตุของการนอนไม่หลับ ใช้เกินจำเป็นนำไปสู่การติดยา. ใช้เป็นยาช่วยระยะสั้น <b>ไม่เกิน 2-4 สัปดาห์</b>. คู่มือแบ่งเป็น 5 กลุ่ม.</p>
+<div class="jump" data-for="drugs">
+  <button data-go="m-over">ตารางเปรียบเทียบ</button><button data-go="m-bzd">1 Benzodiazepine</button><button data-go="m-z">2 GABA-A agonist</button>
+  <button data-go="m-ah">3 Antihistamine</button><button data-go="m-mel">4 Melatonin</button><button data-go="m-new">5 กลุ่มใหม่</button>
+  <button data-go="m-other">ยาในโรคอื่น</button><button data-go="m-avoid">ห้ามใช้</button>
+</div>
+
+<h2 id="m-over">เปรียบเทียบ 5 กลุ่มในตารางเดียว</h2>
+<div class="tw"><table><thead><tr><th>กลุ่ม</th><th>ตัวอย่างยา</th><th>กลไก</th><th>ผลต่อ sleep architecture</th><th>ข้อควรระวัง / ห้ามใช้</th></tr></thead><tbody>
+<tr><td>1. Benzodiazepine</td><td>Clonazepam, diazepam, lorazepam, triazolam, temazepam</td><td>จับ GABA-A receptor แบบ non-selective alpha subunit → Cl⁻ เข้าเซลล์มาก → hyperpolarization</td><td>Sleep latency สั้นลง; NREM ระยะ 3-4 และ REM <b>สั้นลง</b>; ระยะ 2 <b>ยาวขึ้น</b></td><td>ติดยา rebound insomnia หลงลืม ล้ม กดการหายใจ. ห้ามใน severe sleep apnea, myasthenia gravis, ประวัติติดสาร/แอลกอฮอล์, ตั้งครรภ์, ตับวายรุนแรง</td></tr>
+<tr><td>2. GABA-A agonist (non-benzodiazepine, “Z-drugs”)</td><td>Zolpidem, zaleplon, eszopiclone</td><td>เหมือน benzodiazepine แต่จำเพาะต่อ <b>alpha-1 subunit</b> มากกว่า</td><td>Sleep latency สั้น, total sleep time เพิ่ม; กระทบ slow wave/REM <b>น้อยกว่า</b></td><td>Complex sleep behaviors (ละเมอเดิน ละเมอกิน ขับรถ). ห้ามใน ประวัติ complex sleep behaviors, ระบบหายใจล้มเหลว, sleep apnea</td></tr>
+<tr><td>3. Antihistamine (anticholinergic)</td><td>Hydroxyzine, diphenhydramine, chlorpheniramine, dimenhydrinate, cyproheptadine</td><td>บล็อก <b>H1 receptor</b> ในสมอง (+ฤทธิ์ต้าน muscarinic)</td><td>หลับเร็วขึ้นเล็กน้อย แต่ <b>REM ลดลง</b>; ดื้อยาใน 3-5 วัน</td><td>ปากแห้ง ตาพร่า ท้องผูก ปัสสาวะคั่ง ง่วงวันถัดไป สับสนในสูงอายุ. ห้ามใน angle-closure glaucoma, benign prostatic hyperplasia ที่ปัสสาวะคั่ง, dementia</td></tr>
+<tr><td>4. Melatonin และ ramelteon</td><td>Melatonin (immediate/sustained release), ramelteon</td><td>Agonist ของ <b>MT1</b> (นำการนอน) และ <b>MT2</b> (ปรับนาฬิกา) ใน suprachiasmatic nucleus</td><td>ไม่รบกวนโครงสร้างตามธรรมชาติ</td><td>ปวดศีรษะ เวียนศีรษะ ง่วง ฝันแปลก; ไม่ติด ไม่ rebound. ห้าม/ระวัง: autoimmune disease, ตับวายรุนแรง, ใช้ร่วม fluvoxamine</td></tr>
+<tr><td>5.1 Dual orexin receptor antagonists</td><td>Daridorexant, suvorexant, lemborexant</td><td>ปิดกั้น orexin-A/B ที่ <b>orexin receptor type 1 และ 2</b></td><td>เพิ่มทั้ง NREM ระยะ 3 และ REM ใกล้เคียงธรรมชาติที่สุด</td><td>ปวดศีรษะ ง่วงกลางวัน ฝันร้าย ผีอำ. <b>ห้ามใน narcolepsy</b></td></tr>
+<tr><td>5.2 Sedating antidepressants</td><td>Doxepin ขนาดต่ำ 3-6 mg, trazodone, mirtazapine</td><td>Doxepin = highly selective H1 antagonist; trazodone/mirtazapine = block 5-HT2A, alpha-1, H1</td><td>Doxepin เพิ่ม slow wave sleep ไม่กด REM</td><td>Mirtazapine น้ำหนักขึ้น, orthostatic hypotension, ปากแห้ง, QT prolongation. ห้ามใน กล้ามเนื้อหัวใจขาดเลือดเพิ่งเกิด, angle-closure glaucoma, ร่วมกับ monoamine oxidase inhibitors</td></tr>
+</tbody></table></div>
+
+<h2 id="m-bzd">1. Benzodiazepines</h2>
+<p><b>กลไก:</b> จับ GABA-A receptor ทำงานร่วมกับ GABA → ไอออน Cl⁻ ไหลเข้าเซลล์ประสาทมากขึ้น → hyperpolarization (เซลล์ถูกยับยั้ง).</p>
+<p><b>ข้อบ่งชี้:</b> anxiety disorders, adjustment disorder/depressive disorder with anxiety, alcohol withdrawal syndrome และ alcohol withdrawal delirium, นอนไม่หลับ (ครั้งคราว หาสาเหตุแล้วแก้), ยาระงับชัก, ยาคลายกล้ามเนื้อ.</p>
+<h4>เลือกตามระยะเวลาออกฤทธิ์</h4>
+<div class="tw"><table><thead><tr><th>ชนิด</th><th>ตัวอย่าง</th><th>เหมาะกับ</th><th>ข้อเสีย</th></tr></thead><tbody>
+<tr><td>ออกฤทธิ์สั้น</td><td>Lorazepam, triazolam</td><td>หลับยากช่วงแรก (initial insomnia)</td><td>—</td></tr>
+<tr><td>ออกฤทธิ์สั้นและ “เร็ว”</td><td>Alprazolam, midazolam</td><td>—</td><td>โอกาสติดยาสูง ถอนยายาก/ถอนยาง่ายเกิดอาการถอนยา</td></tr>
+<tr><td>ออกฤทธิ์ยาว</td><td>Clonazepam, diazepam</td><td>หลับไม่สนิทระหว่างคืน หรือตื่นเร็วกว่าปกติ</td><td>ง่วงค้างวันถัดไป</td></tr>
+</tbody></table></div>
+<p><b>ผลข้างเคียง:</b> กดระบบประสาท (ง่วงกลางวัน คิด/ตัดสินใจลดลง anterograde amnesia สับสน ละเมอ เดินเซ) เพิ่มความเสี่ยงอุบัติเหตุและล้มในสูงอายุ (ลดขนาดยา) ระวังคนขับรถ/ใช้เครื่องจักร. กดการหายใจ ความดันต่ำ หัวใจเต้นช้า. ติดยา ดังนั้น <b>ไม่ควรใช้ต่อเนื่องเกิน 2 สัปดาห์</b> และพบ rebound insomnia เมื่อหยุด.</p>
+<h4>ตารางที่ 1 Benzodiazepine ตาม half-life และ potency (จากคู่มือ)</h4>
+<div class="tw"><table><thead><tr><th>กลุ่ม</th><th>ชื่อสามัญ (ชื่อการค้า)</th><th>Dose equivalent (mg)</th><th>ขนาดยา (mg/วัน)</th></tr></thead><tbody>
+<tr><td>Long half-life, high potency</td><td>Clonazepam (Rivotril)</td><td>0.25</td><td>0.5-4</td></tr>
+<tr><td rowspan="5">Long half-life, low potency</td><td>Chlordiazepoxide (Librium)</td><td>10</td><td>15-40</td></tr>
+<tr><td>Diazepam (Valium)</td><td>5</td><td>5-40</td></tr>
+<tr><td>Prazepam (Prasepine)</td><td>10</td><td>20-60</td></tr>
+<tr><td>Clorazepate (Tranxene)</td><td>7.5</td><td>15-60</td></tr>
+<tr><td>Flurazepam* (Dalmadorm)</td><td>5</td><td>15-30</td></tr>
+<tr><td rowspan="4">Short half-life, high potency</td><td>Lorazepam (Ativan)</td><td>1</td><td>1-6</td></tr>
+<tr><td>Alprazolam (Xanax)</td><td>0.5</td><td>0.75-4</td></tr>
+<tr><td>Triazolam* (Halcion)</td><td>0.1-0.03 (ตามที่พิมพ์)</td><td>0.125-0.5</td></tr>
+<tr><td>Midazolam* (Dormicum)</td><td>1.25-1.7</td><td>7.5-15</td></tr>
+<tr><td>Short half-life, low potency</td><td>Temazepam* (Euhypnos)</td><td>5</td><td>15-30</td></tr>
+</tbody></table></div>
+<p class="cap">* = ใช้เป็นยานอนหลับ</p>
+
+<h2 id="m-z">2. GABA-A agonists (zolpidem, zaleplon, eszopiclone)</h2>
+<ul>
+<li><b>กลไก:</b> เหมือน benzodiazepine แต่เลือกจับ <b>alpha-1 subunit</b> มากกว่า → Cl⁻ เข้าเซลล์ → hyperpolarization.</li>
+<li><b>ข้อบ่งชี้:</b> นอนไม่หลับ ออกฤทธิ์เร็ว ดูดซึมดี พิษน้อยกว่า benzodiazepine. Zolpidem/zaleplon ใช้ initial insomnia; <b>eszopiclone</b> ใช้ในผู้ป่วยที่หลับแล้วตื่นกลางคืนหรือตื่นเร็ว.</li>
+<li><b>ผลต่อการนอน:</b> sleep latency สั้นลง total sleep time เพิ่ม กระทบ slow wave sleep และ REM น้อยกว่า benzodiazepine.</li>
+<li><b>ผลข้างเคียง:</b> วิตกกังวลหรือพฤติกรรมแปลก ๆ ขณะหลับที่จำไม่ได้ (<b>complex sleep behaviors</b> เช่น ละเมอเดิน ละเมอกินอาหาร ขับรถ), เวียนศีรษะ ง่วงค้างตอนเช้า (น้อยกว่า benzodiazepine ออกฤทธิ์ยาว), rebound insomnia ถ้าหยุดทันที.</li>
+<li><b>ห้ามใช้:</b> ประวัติ complex sleep behaviors, ระบบทางเดินหายใจล้มเหลวเฉียบพลัน/เรื้อรัง, sleep apnea.</li>
+</ul>
+
+<h2 id="m-ah">3. Antihistamine (anticholinergic)</h2>
+<ul>
+<li><b>ตัวอย่าง:</b> hydroxyzine, diphenhydramine, chlorpheniramine, dimenhydrinate, cyproheptadine.</li>
+<li><b>กลไก:</b> บล็อก histamine H1 receptor ในระบบประสาทส่วนกลาง (ระบบที่กระตุ้นให้ตื่น) → ง่วง และมักต้าน muscarinic receptor (anticholinergic effect) ด้วย.</li>
+<li><b>ข้อบ่งชี้:</b> ยาแก้แพ้ ใช้ช่วงสั้น ๆ ไม่ใช่ยาหลักรักษา insomnia แต่เหมาะกับผู้ป่วยที่มีทั้งอาการภูมิแพ้และนอนไม่หลับ.</li>
+<li><b>ผลต่อการนอน:</b> หลับเร็วขึ้นเล็กน้อยระยะแรก แต่ลด REM sleep; ใช้ติดกันเกิน 3-5 วันมักเกิด tolerance.</li>
+<li><b>ผลข้างเคียง:</b> ปากแห้ง ตาพร่า ท้องผูก ปัสสาวะคั่ง ง่วงมากวันถัดไป สับสนมึนงง (ผู้สูงอายุ).</li>
+<li><b>ห้ามใช้:</b> angle-closure glaucoma, benign prostatic hyperplasia ที่ปัสสาวะคั่ง, dementia ในผู้สูงอายุ.</li>
+</ul>
+
+<h2 id="m-mel">4. Melatonin และ ramelteon</h2>
+<ul>
+<li><b>กลไก:</b> agonist ที่ <b>MT1 receptor</b> (melatonin receptor type 1: ช่วยเหนี่ยวนำการนอน sleep onset) และ <b>MT2 receptor</b> (type 2: ปรับ circadian rhythm) ที่ suprachiasmatic nucleus.</li>
+<li><b>รูปแบบ:</b> (1) immediate release เช่น กัมมี่ 3, 5, 10 mg ยังไม่ขึ้นทะเบียนเป็นยาในประเทศไทย; (2) <b>sustained release 2 mg</b> จำหน่ายเป็นยาในไทย ทานก่อนนอนประมาณ 1 ชั่วโมง.</li>
+<li><b>ข้อบ่งชี้:</b> นอนไม่หลับในผู้ป่วยอายุ <b>&gt; 55 ปี</b> แบบปฐมภูมิ (ไม่มีสาเหตุ), ผู้สูงอายุที่ melatonin ธรรมชาติต่ำ, circadian rhythm sleep disorders เช่น jet lag และ shift work, sleep-onset insomnia.</li>
+<li><b>ผลต่อการนอน:</b> ไม่รบกวนโครงสร้างและวงจรการนอนตามธรรมชาติ ช่วยปรับสมดุลวงจรหลับ-ตื่น.</li>
+<li><b>ผลข้างเคียง:</b> ปวดศีรษะ เวียนศีรษะ ง่วงกลางวัน ฝันร้าย/แปลก ๆ. <b>ไม่ติดยา ไม่มีอาการถอนยา ไม่ rebound</b> ใช้ต่อเนื่องได้ถึง 13 สัปดาห์.</li>
+<li><b>ห้าม/ระวัง:</b> autoimmune diseases (อาจกระตุ้นภูมิคุ้มกัน), ตับพร่องรุนแรง, หลีกเลี่ยงร่วมกับ <b>fluvoxamine</b> (เพิ่มระดับ ramelteon รุนแรง), ตั้งครรภ์/ให้นมบุตร ข้อมูลความปลอดภัยยังไม่พอ.</li>
+</ul>
+
+<h2 id="m-new">5. กลุ่มยาใหม่</h2>
+<h3>5.1 Dual orexin receptor antagonists (daridorexant, suvorexant, lemborexant)</h3>
+<ul>
+<li><b>กลไก:</b> ปิดกั้น orexin-A และ orexin-B ที่ <b>orexin receptor type 1 (OX1R)</b> และ <b>type 2 (OX2R)</b> ซึ่งเป็นระบบส่งสัญญาณให้สมองตื่น ต่างจากกลุ่มเดิมที่ “กดสมอง”.</li>
+<li><b>ข้อบ่งชี้:</b> chronic insomnia ทั้งหลับยากและหลับไม่ต่อเนื่อง ใช้ระยะยาวได้อย่างปลอดภัยตามคำแนะนำปี 2026 (ตามคู่มือ).</li>
+<li><b>ผลต่อการนอน:</b> เพิ่มทั้ง NREM ระยะ 3 และ REM sleep ใกล้ธรรมชาติที่สุด.</li>
+<li><b>ผลข้างเคียง:</b> ปวดศีรษะ ง่วงกลางวัน (พบน้อยใน daridorexant เพราะ half-life สั้นประมาณ 8 ชม.), ฝันร้าย, ภาวะคล้ายผีอำ.</li>
+<li><b>ห้ามใช้:</b> narcolepsy (ขาด orexin อยู่แล้ว).</li>
+</ul>
+<h3>5.2 Sedating antidepressants (doxepin ขนาดต่ำ, trazodone, mirtazapine)</h3>
+<ul>
+<li><b>กลไก:</b> Doxepin ขนาดต่ำ 3-6 mg ออกฤทธิ์เป็น highly selective H1 receptor antagonist. Trazodone/mirtazapine เป็นตัวบล็อก <b>5-HT2A, alpha-1 และ H1 receptors</b>.</li>
+<li><b>ข้อบ่งชี้:</b> นอนไม่หลับชนิดหลับไม่ต่อเนื่อง หรือนอนไม่หลับที่มีซึมเศร้า/วิตกกังวลร่วม.</li>
+<li><b>ผลต่อการนอน:</b> doxepin ขนาดต่ำเพิ่ม slow wave sleep ไม่กด REM sleep.</li>
+<li><b>ผลข้างเคียง:</b> น้ำหนักเพิ่ม (mirtazapine), orthostatic hypotension, ปากแห้งคอแห้ง, QT prolongation.</li>
+<li><b>ห้ามใช้:</b> กล้ามเนื้อหัวใจขาดเลือดที่เพิ่งเกิด, angle-closure glaucoma, ร่วมกับ monoamine oxidase inhibitors.</li>
+</ul>
+
+<h2 id="m-other">6. ยาในโรคอื่นของการนอนหลับ</h2>
+<div class="tw"><table><thead><tr><th>โรค</th><th>ยาที่ใช้</th><th>ยาที่กระตุ้น/ทำให้แย่</th></tr></thead><tbody>
+<tr><td>Narcolepsy</td><td>Modafinil, methylphenidate (ลดง่วง); imipramine, fluoxetine (ลด cataplexy)</td><td>Dual orexin receptor antagonists (ห้าม)</td></tr>
+<tr><td>NREM parasomnia</td><td>Clonazepam, diazepam; amitriptyline, imipramine</td><td>Zolpidem, แอลกอฮอล์ อดนอน</td></tr>
+<tr><td>Nightmare disorder</td><td>คู่มือ: benzodiazepine, TCAs; สไลด์: prazosin 1-3 mg/วัน (ไม่แนะนำ clonazepam, venlafaxine)</td><td>SSRIs, beta blocker, calcium channel blocker, L-dopa</td></tr>
+<tr><td>REM sleep behavior disorder</td><td>Clonazepam, melatonin 3-12 mg; levodopa ถ้ามี Parkinson's disease</td><td><b>TCAs, fluoxetine, venlafaxine</b> ทำให้แย่ลง</td></tr>
+<tr><td>Restless legs syndrome</td><td>Ropinirole, pramipexole (dopamine agonist); gabapentin; clonazepam</td><td>Antipsychotic (haloperidol), คาเฟอีน, แอลกอฮอล์</td></tr>
+<tr><td>Periodic limb movement disorder</td><td>Clonazepam</td><td>ยา antidepressant (สัมพันธ์)</td></tr>
+<tr><td>Circadian rhythm disorders</td><td>Melatonin (+ แสงจ้า &gt; 10,000 lux)</td><td>—</td></tr>
+</tbody></table></div>
+
+<h2 id="m-avoid">7. ห้ามใช้ยาไหนในผู้ป่วยแบบไหน</h2>
+<div class="tw"><table><thead><tr><th>ผู้ป่วย</th><th>หลีกเลี่ยง</th></tr></thead><tbody>
+<tr><td>Sleep apnea / ระบบหายใจล้มเหลว</td><td>Benzodiazepine, GABA-A agonists</td></tr>
+<tr><td>Myasthenia gravis</td><td>Benzodiazepine</td></tr>
+<tr><td>ประวัติติดสารเสพติด/แอลกอฮอล์, ตั้งครรภ์, ตับวายรุนแรง</td><td>Benzodiazepine</td></tr>
+<tr><td>ประวัติ complex sleep behaviors</td><td>Zolpidem, zaleplon, eszopiclone</td></tr>
+<tr><td>Narcolepsy</td><td>Dual orexin receptor antagonists</td></tr>
+<tr><td>Angle-closure glaucoma</td><td>Antihistamine, sedating antidepressants</td></tr>
+<tr><td>Benign prostatic hyperplasia ปัสสาวะคั่ง / dementia ผู้สูงอายุ</td><td>Antihistamine (anticholinergic)</td></tr>
+<tr><td>Autoimmune disease / ตับวายรุนแรง</td><td>Melatonin</td></tr>
+<tr><td>กำลังใช้ fluvoxamine</td><td>Ramelteon</td></tr>
+<tr><td>ใช้ monoamine oxidase inhibitors / เพิ่งกล้ามเนื้อหัวใจขาดเลือด</td><td>Sedating antidepressants (doxepin, trazodone, mirtazapine)</td></tr>
+<tr><td>REM sleep behavior disorder</td><td>TCAs, fluoxetine, venlafaxine</td></tr>
+</tbody></table></div>
+<h3>เลือกยาตามสถานการณ์ (สรุปจากข้อบ่งชี้ในคู่มือ)</h3>
+<div class="tw"><table><thead><tr><th>สถานการณ์</th><th>ตัวเลือก</th></tr></thead><tbody>
+<tr><td>หลับยากช่วงแรก ใช้ชั่วคราว</td><td>Benzodiazepine ออกฤทธิ์สั้น (ระวังชนิดเร็ว), zolpidem, zaleplon</td></tr>
+<tr><td>หลับแล้วตื่นกลางคืน/ตื่นเร็ว</td><td>Eszopiclone, benzodiazepine ออกฤทธิ์ยาว, doxepin ขนาดต่ำ, DORAs</td></tr>
+<tr><td>อายุ &gt; 55 ปี นอนไม่หลับปฐมภูมิ</td><td>Melatonin</td></tr>
+<tr><td>Jet lag / shift work</td><td>Melatonin</td></tr>
+<tr><td>นอนไม่หลับ + ซึมเศร้า/วิตกกังวล</td><td>Trazodone, mirtazapine</td></tr>
+<tr><td>นอนไม่หลับ + ภูมิแพ้ ช่วงสั้น</td><td>Antihistamine</td></tr>
+<tr><td>Chronic insomnia ใช้ระยะยาว</td><td>Dual orexin receptor antagonists</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ================= TAB 4: QUIZ ================= -->
+<section class="panel" id="p-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
+<h1>Quiz ฝึกทำข้อสอบ (iRAT / tApp)</h1>
+<p class="lead">เลือกหมวดแล้วกดเริ่ม ตอบแล้วเห็นเฉลยพร้อมเหตุผลทันที จบแล้วดูข้อที่ผิดและทำซ้ำได้.</p>
+<div id="quizRoot"></div>
+</section>
+
+</main>
+<script>
+(function(){
+/* ---------- tabs ---------- */
+var TABS=["content","diseases","drugs","quiz"];
+function showTab(name,scroll){
+  if(TABS.indexOf(name)<0)name="content";
+  TABS.forEach(function(t){
+    var p=document.getElementById("p-"+t),b=document.getElementById("t-"+t);
+    p.hidden=(t!==name);b.setAttribute("aria-selected",t===name?"true":"false");
+  });
+  if(scroll!==false)window.scrollTo(0,0);
+}
+document.querySelector("nav.tabs").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-tab]");if(!b)return;
+  var n=b.getAttribute("data-tab");showTab(n);
+  try{history.replaceState(null,"","#"+n);}catch(x){location.hash=n;}
+});
+window.addEventListener("hashchange",function(){showTab((location.hash||"").slice(1))});
+showTab((location.hash||"").slice(1),false);
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button[data-go]");if(!b)return;
+  var el=document.getElementById(b.getAttribute("data-go"));
+  if(el)el.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+/* ---------- hypnogram ---------- */
+(function(){
+  var svg=document.getElementById("hyp");if(!svg)return;
+  var L=70,R=700,T=20,B=230,H=8,ns="http://www.w3.org/2000/svg";
+  var rows=[["ตื่น",0],["REM sleep",1],["ระยะ 1",2],["ระยะ 2",3],["ระยะ 3-4",4]];
+  function X(t){return L+(R-L)*t/H}function Y(l){return T+(B-T)*l/4}
+  var pts=[[0,0],[0.15,2],[0.35,3],[0.6,4],[1.05,4],[1.25,3],[1.4,1],[1.55,1],[1.6,3],[1.8,4],[2.3,4],[2.6,3],[2.9,1],[3.1,1],[3.15,3],[3.4,4],[3.6,3],[3.9,3],[4.2,1],[4.7,1],[4.75,3],[5.2,3],[5.4,1],[6.1,1],[6.15,3],[6.6,3],[6.9,1],[7.6,1],[7.7,0],[8,0]];
+  var s="";
+  rows.forEach(function(r){var y=Y(r[1]);
+    s+='<line x1="'+L+'" x2="'+R+'" y1="'+y+'" y2="'+y+'" style="stroke:var(--line);stroke-width:1"/>';
+    s+='<text x="'+(L-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="12" style="fill:var(--ink2)">'+r[0]+'</text>';});
+  for(var h=0;h<=8;h++){s+='<text x="'+X(h)+'" y="'+(B+20)+'" text-anchor="middle" font-size="12" style="fill:var(--ink2)">'+h+'</text>';}
+  s+='<text x="'+((L+R)/2)+'" y="'+(B+40)+'" text-anchor="middle" font-size="12" style="fill:var(--ink2)">เวลาหลังเข้านอน (ชั่วโมง)</text>';
+  /* REM bands */
+  [[1.4,1.55],[2.9,3.1],[4.2,4.7],[5.4,6.1],[6.9,7.6]].forEach(function(b){
+    s+='<rect x="'+X(b[0])+'" y="'+T+'" width="'+(X(b[1])-X(b[0]))+'" height="'+(B-T)+'" style="fill:var(--rem);opacity:.14"/>';});
+  var d="M"+X(pts[0][0])+" "+Y(pts[0][1]);
+  for(var i=1;i<pts.length;i++){d+=" L"+X(pts[i][0])+" "+Y(pts[i-1][1])+" L"+X(pts[i][0])+" "+Y(pts[i][1]);}
+  s+='<path d="'+d+'" style="fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round"/>';
+  s+='<text x="'+(X(7.25))+'" y="'+(T-6)+'" text-anchor="middle" font-size="12" style="fill:var(--rem)">REM ยาวขึ้นท้ายคืน</text>';
+  s+='<text x="'+(X(1.5))+'" y="'+(Y(4)+16)+'" text-anchor="middle" font-size="12" style="fill:var(--ink2)">หลับลึกมากต้นคืน</text>';
+  svg.innerHTML=s;svg.removeAttribute("height");
+})();
+
+/* ---------- quiz data ---------- */
+var Q=[
+{t:"c",q:"โครงสร้างใดทำหน้าที่เป็นตัวควบคุมจังหวะ (pacemaker) ของนาฬิกาชีวภาพ?",o:["Suprachiasmatic nucleus ในไฮโปทาลามัส","Pineal gland","Locus coeruleus","Ventrolateral preoptic area"],a:0,e:"Suprachiasmatic nucleus เป็นศูนย์กลางนาฬิกาชีวภาพ. Pineal gland เพียงหลั่ง melatonin ตามคำสั่งของมัน."},
+{t:"c",q:"ในเวลากลางวัน เหตุใดไม่มีการหลั่ง melatonin?",o:["แสงกระตุ้น suprachiasmatic nucleus ผ่าน retinohypothalamic tract แล้วส่งสัญญาณไปยับยั้ง pineal gland","แสงกระตุ้น pineal gland โดยตรงให้หยุดหลั่ง","Orexin ไปทำลายเซลล์ใน pineal gland","GABA จาก ventrolateral preoptic area ยับยั้ง melatonin"],a:0,e:"เส้นทาง: แสง → retina → retinohypothalamic tract → suprachiasmatic nucleus → ยับยั้ง pineal gland."},
+{t:"c",q:"Orexin (hypocretin) สร้างจากบริเวณใด และกระตุ้นอะไร?",o:["Lateral hypothalamic area → reticular activating system","Ventrolateral preoptic area → locus coeruleus","Raphe nuclei → hypothalamus","Tuberomammillary nucleus → cortex"],a:0,e:"Orexin มาจาก lateral hypothalamic area ไปกระตุ้น reticular activating system ทำให้ตื่นตัว."},
+{t:"c",q:"ศูนย์ควบคุมการนอนหลับ ventrolateral preoptic area ทำให้หลับด้วยกลไกใด?",o:["หลั่ง GABA ยับยั้ง reticular activating system และระบบตื่น","หลั่ง melatonin","หลั่ง acetylcholine กระตุ้น REM sleep","ยับยั้ง pineal gland"],a:0,e:"กลุ่มเซลล์ใน ventrolateral preoptic area หลั่ง GABA ส่งไปยับยั้ง locus coeruleus, raphe nuclei และ tuberomammillary nucleus."},
+{t:"c",q:"สารสื่อประสาทใดมีระดับกิจกรรม “เป็นศูนย์” ในช่วง REM sleep?",o:["Norepinephrine จาก locus coeruleus","Acetylcholine","Orexin","GABA"],a:0,e:"Norepinephrine สูงตอนตื่น ต่ำตอนหลับ และเป็นศูนย์ใน REM sleep. ส่วน acetylcholine สูงทั้งตอนตื่นและ REM."},
+{t:"c",q:"ยาแก้แพ้บางชนิดทำให้ง่วง เพราะเหตุใด?",o:["บล็อก H1 receptor ของ histamine จาก tuberomammillary nucleus ในระบบตื่น","กระตุ้นการหลั่ง GABA โดยตรง","เพิ่ม orexin","ยับยั้ง acetylcholine ใน REM sleep"],a:0,e:"Histamine จาก tuberomammillary nucleus ทำงานผ่าน H1 receptor เพื่อให้ตื่น การบล็อกจึงง่วง."},
+{t:"c",q:"คลื่นไฟฟ้าสมองแบบใดเป็นลักษณะเด่นของ NREM ระยะ 2?",o:["Sleep spindle และ K-complex","Delta wave มากกว่า 50%","Beta wave","คลื่นความถี่สูง amplitude ต่ำ"],a:0,e:"ระยะ 2: theta ร่วมกับ sleep spindle (12-14 เฮิรตซ์) และ K-complex."},
+{t:"c",q:"ข้อใดเกิดขึ้นใน NREM ระยะ 3-4 (slow wave sleep)?",o:["Delta wave และหลั่ง growth hormone, ปลุกยาก","ตากลอกเร็วและกล้ามเนื้ออ่อนแรง","ฝันชัดเจนและจำได้","Alpha wave ตอนหลับตา"],a:0,e:"หลับลึก คลื่นช้า delta หลั่ง growth hormone ปลุกยาก. ตากลอกเร็ว/ฝันชัดเป็น REM sleep."},
+{t:"c",q:"ข้อใด “ไม่ถูกต้อง” เกี่ยวกับ REM sleep?",o:["ตึงตัวของกล้ามเนื้อเพิ่มขึ้นมากกว่า NREM","คลื่นไฟฟ้าสมองความถี่สูง amplitude ต่ำ","ถูกปลุกแล้วจำฝันได้","หายใจ ชีพจร ความดัน เพิ่มขึ้น"],a:0,e:"REM sleep กล้ามเนื้อลดตึงตัว/อ่อนแรง (atonia) ไม่ใช่เพิ่ม."},
+{t:"c",q:"วงจรการนอนหลับ 1 รอบใช้เวลาประมาณเท่าไร และใน 1 คืนมีกี่รอบ?",o:["ประมาณ 90 นาที, 4-6 รอบ","ประมาณ 30 นาที, 10-12 รอบ","ประมาณ 3 ชั่วโมง, 2-3 รอบ","ประมาณ 60 นาที, 8 รอบ"],a:0,e:"1 รอบ ≈ 90 นาที และ 4-6 รอบต่อคืน."},
+{t:"c",q:"ผู้ป่วยในครอบครัวมีการกลายพันธุ์ของยีน CRY1 มักสัมพันธ์กับความผิดปกติใด?",o:["Delayed sleep phase disorder","Advanced sleep phase disorder","Narcolepsy","Sleep terrors"],a:0,e:"CRY1 mutation สัมพันธ์กับ familial delayed sleep phase disorder (night owls)."},
+{t:"d",q:"ชายอายุ 17 ปี ง่วงฝืนไม่ได้ระหว่างเรียนทุกวัน และมีขาอ่อนแรงทรุดลงทุกครั้งที่หัวเราะ โดยยังรู้ตัวดี ข้อใดเป็นกลไกที่น่าจะเป็นที่สุด?",o:["Hypocretin-1 (orexin) ลดลง","Melatonin มากเกินไป","Serotonin มากเกินใน REM sleep","GABA ลดลงใน ventrolateral preoptic area"],a:0,e:"ง่วงฝืนไม่ได้ + cataplexy = narcolepsy type 1 จาก orexin ต่ำ."},
+{t:"d",q:"ผลตรวจใดเข้าเกณฑ์วินิจฉัย narcolepsy ตามคู่มือ?",o:["Multiple sleep latency test: sleep latency เฉลี่ย 6 นาที และพบ REM sleep onset 3 ครั้ง","Sleep latency เฉลี่ย 12 นาที พบ REM sleep onset 1 ครั้ง","REM latency 60 นาที","Delta wave มากกว่า 50%"],a:0,e:"เกณฑ์: REM latency ≤ 15 นาที หรือ sleep latency เฉลี่ย ≤ 8 นาที และ REM sleep onset ≥ 2 ครั้ง."},
+{t:"d",q:"ยาข้อใดใช้ลดอาการ cataplexy ใน narcolepsy?",o:["Imipramine หรือ fluoxetine","Modafinil","Zolpidem","Diphenhydramine"],a:0,e:"Modafinil/methylphenidate ลดอาการง่วง ส่วน imipramine/fluoxetine ลด cataplexy."},
+{t:"d",q:"เด็กชาย 6 ปี ร้องกรีดช่วงต้นคืน ตาเบิก เหงื่อแตก ใจสั่น ปลอบไม่ได้ ตอนเช้าจำเหตุการณ์ไม่ได้ วินิจฉัยใดเหมาะสมที่สุด?",o:["Sleep terrors","Nightmare disorder","REM sleep behavior disorder","Narcolepsy"],a:0,e:"ต้นคืน + autonomic arousal + จำไม่ได้ = NREM arousal disorder ชนิด sleep terrors."},
+{t:"d",q:"การดูแลที่เหมาะสมกับเด็กที่เป็น sleep terrors ซึ่งเกิดเวลาเดิมทุกคืนคือข้อใด?",o:["ปลุกก่อนเวลาเกิดอาการ 15-30 นาที ต่อเนื่อง 2-4 สัปดาห์","ปลุกแรง ๆ ระหว่างเกิดอาการ","ให้ amitriptyline ทุกรายทันที","ให้ zolpidem ก่อนนอน"],a:0,e:"Scheduled awakening เป็นการรักษาโดยไม่ใช้ยา. ไม่ควรปลุกแรงขณะเกิดอาการ และ zolpidem เป็นตัวกระตุ้น."},
+{t:"d",q:"ชายอายุ 68 ปี ครึ่งหลังของคืนตะโกนและต่อยภรรยา เล่าว่าฝันถูกไล่ล่า ตื่นแล้วรู้ตัวดี ตรวจการนอนพบ REM sleep โดยกล้ามเนื้อยังมีความตึงตัว โรคใดที่ต้องติดตามเพิ่ม?",o:["Parkinson's disease หรือโรคกลุ่ม synucleinopathy","Epilepsy","Narcolepsy","Obstructive sleep apnea"],a:0,e:"REM sleep behavior disorder สัมพันธ์กับ synucleinopathy (Parkinson's disease, Lewy bodies, multiple system atrophy)."},
+{t:"d",q:"ยาข้อใดอาจทำให้ REM sleep behavior disorder แย่ลง?",o:["Fluoxetine, venlafaxine และ tricyclic antidepressants","Clonazepam","Melatonin","Levodopa ในผู้ป่วย Parkinson's disease"],a:0,e:"Clonazepam และ melatonin เป็นยารักษา. TCAs, fluoxetine, venlafaxine ทำให้แย่ลง."},
+{t:"d",q:"ข้อใดแยก nightmare disorder ออกจาก sleep terrors ได้ดีที่สุด?",o:["Nightmare: ตื่นเต็มที่และจำเนื้อฝันได้ ครึ่งหลังของคืน (REM sleep)","Nightmare: เกิดต้นคืน ตื่นมึนงง","Nightmare: ปลุกยากมาก","Nightmare: ไม่มีผลกับการนอน"],a:0,e:"Nightmare = REM sleep ปลายคืน จำได้. Sleep terrors = NREM ต้นคืน จำไม่ได้."},
+{t:"d",q:"ผู้ป่วย Parkinson's disease เริ่มฝันร้ายบ่อยหลังเริ่มยาใหม่ ยาข้อใดมีโอกาสเป็นสาเหตุ?",o:["L-dopa","Iron supplement","Melatonin","Ibuprofen"],a:0,e:"ยาที่กระตุ้นฝันร้าย: SSRIs, beta blocker, calcium channel blocker, L-dopa."},
+{t:"d",q:"เกณฑ์ความถี่และระยะเวลาของ insomnia disorder คือข้อใด?",o:["อย่างน้อย 3 คืนต่อสัปดาห์ นานอย่างน้อย 3 เดือน","อย่างน้อย 1 คืนต่อเดือน นาน 1 เดือน","อย่างน้อย 7 คืนต่อสัปดาห์ นาน 1 สัปดาห์","อย่างน้อย 3 คืนต่อเดือน นาน 6 เดือน"],a:0,e:"อาการเกิด ≥ 3 วันต่อสัปดาห์ และต่อเนื่อง ≥ 3 เดือน แม้มีโอกาสนอนเพียงพอ."},
+{t:"d",q:"ข้อใดขัดกับหลักสุขอนามัยการนอน (sleep hygiene)?",o:["ดูโทรทัศน์บนเตียงจนง่วงแล้วหลับ","ตื่นนอนเวลาเดิมทุกวันแม้วันหยุด","งดคาเฟอีน 4-6 ชั่วโมงก่อนนอน","งีบกลางวันไม่เกิน 20 นาที"],a:0,e:"เตียงมีไว้นอนและกิจกรรมทางเพศเท่านั้น (stimulus control)."},
+{t:"d",q:"หญิงตั้งครรภ์ 30 ปี รู้สึกคลานที่ขาตอนเย็น นั่งพักแย่ลง เดินแล้วดีขึ้น ควรหาสาเหตุร่วมใดที่แก้ไขได้?",o:["ภาวะขาดธาตุเหล็กและ folate","ขาด vitamin C","ภาวะ hypocretin ต่ำ","Synuclein สะสมในก้านสมอง"],a:0,e:"ลักษณะ URGE = restless legs syndrome; รักษาสาเหตุ เช่น เสริมธาตุเหล็ก/folate."},
+{t:"d",q:"ข้อใดแยก periodic limb movement disorder จาก restless legs syndrome ได้ถูกต้อง?",o:["Periodic limb movement disorder เกิดขณะหลับ ผู้ป่วยมักไม่รู้ตัว","Periodic limb movement disorder ผู้ป่วยบรรยายอาการได้ตอนตื่น","Periodic limb movement disorder ต้องใช้ levodopa","Periodic limb movement disorder เกิดในเด็กเท่านั้น"],a:0,e:"Restless legs syndrome เป็นอาการตอนตื่นที่ผู้ป่วยรู้สึกเอง. PLMD เกิดขณะหลับ มักตามด้วยการตื่นสั้น ๆ."},
+{t:"d",q:"ชายสูงอายุง่วงหัวค่ำ ตื่นตี 3 ทุกวัน เข้านอนตั้งแต่ 19.00 น. แต่เช้ากระปรี้กระเปร่า โรคใดเหมาะที่สุด?",o:["Advanced sleep phase disorder","Delayed sleep phase disorder","Insomnia disorder","Narcolepsy"],a:0,e:"นาฬิกาเลื่อนไปเร็ว (early birds) พบมากในผู้สูงอายุ."},
+{t:"d",q:"ข้อใดถูกต้องเกี่ยวกับ jet lag?",o:["Night owls ปรับตัวยากเมื่อเดินทางไปทางตะวันออก","Early birds ปรับยากเมื่อไปทางตะวันออก","ไม่ขึ้นกับทิศทาง","ปรับได้ 8 ชั่วโมงภายใน 1 คืน"],a:0,e:"ไปตะวันออก = ต้องนอนเร็วขึ้น (phase advance) ซึ่ง night owls ทำยาก. ปรับได้ 1-2 เขตเวลา/วัน."},
+{t:"d",q:"ช่วงเวลาใดของวงจรหลับ-ตื่นที่ทำให้คนทำงานกะมีความเสี่ยงอุบัติเหตุจากความง่วงสูงสุด?",o:["03.00-05.00 น.","12.00-14.00 น.","19.00-21.00 น.","09.00-10.00 น."],a:0,e:"จุดต่ำของ sleep-wake rhythm อยู่ราว 3-5 โมงเช้า."},
+{t:"p",q:"กลไกของ benzodiazepine คือข้อใด?",o:["จับ GABA-A receptor (non-selective alpha subunit) ทำให้ Cl⁻ เข้าเซลล์มากขึ้น เกิด hyperpolarization","บล็อก orexin receptor","บล็อก H1 receptor","กระตุ้น MT1/MT2 receptor"],a:0,e:"Benzodiazepine เสริมฤทธิ์ GABA ที่ GABA-A receptor."},
+{t:"p",q:"ผลของ benzodiazepine ต่อ sleep cycle คือข้อใด?",o:["Sleep latency สั้นลง, NREM ระยะ 3-4 และ REM สั้นลง, ระยะ 2 ยาวขึ้น","เพิ่ม REM และระยะ 3 ทั้งคู่","ไม่เปลี่ยนโครงสร้างเลย","เพิ่ม REM ลดระยะ 2"],a:0,e:"หลับนานขึ้นแต่คุณภาพการนอนลึกอาจลดลง."},
+{t:"p",q:"ชายอายุ 58 ปี มี severe sleep apnea และนอนไม่หลับ ยาใดห้ามใช้?",o:["Lorazepam","Melatonin sustained release","Ramelteon","Daridorexant"],a:0,e:"Benzodiazepine และ GABA-A agonists ห้ามใน sleep apnea."},
+{t:"p",q:"ผู้ป่วยที่ได้รับ zolpidem ถูกพบว่ากินอาหารในครัวกลางดึกโดยจำไม่ได้ เป็นผลข้างเคียงใด?",o:["Complex sleep behaviors","Rebound REM","Cataplexy","Anticholinergic syndrome"],a:0,e:"Zolpidem อาจก่อละเมอเดิน/กิน/ขับรถ. ห้ามใช้ในผู้ที่มีประวัตินี้."},
+{t:"p",q:"ผู้ป่วยชายอายุ 72 ปี มี benign prostatic hyperplasia ที่ปัสสาวะคั่ง ขอยานอนหลับ ยาใดควรหลีกเลี่ยงที่สุด?",o:["Diphenhydramine","Melatonin sustained release","Doxepin ขนาด 3 mg (ถ้าไม่มี glaucoma)","Daridorexant"],a:0,e:"Antihistamine (anticholinergic) ห้ามในต่อมลูกหมากโตที่ปัสสาวะคั่ง, angle-closure glaucoma, dementia."},
+{t:"p",q:"Melatonin ออกฤทธิ์ที่ MT1 และ MT2 receptor อย่างไร?",o:["MT1 ช่วยเริ่มหลับ, MT2 ปรับ circadian rhythm","MT1 ปรับ circadian rhythm, MT2 ช่วยเริ่มหลับ","ทั้งสองบล็อก orexin","ทั้งสองเสริม GABA"],a:0,e:"MT1 = sleep onset; MT2 = ปรับนาฬิกาชีวภาพ ที่ suprachiasmatic nucleus."},
+{t:"p",q:"ผู้ป่วยรายใดไม่ควรได้ ramelteon?",o:["ผู้ที่ใช้ fluvoxamine อยู่","ผู้อายุ 60 ปีที่เป็น primary insomnia","ผู้มี jet lag","ผู้ทำงานกะ"],a:0,e:"Fluvoxamine เพิ่มระดับ ramelteon อย่างรุนแรง."},
+{t:"p",q:"ผู้ป่วย narcolepsy ไม่ควรได้ยากลุ่มใด?",o:["Dual orexin receptor antagonists","Modafinil","Imipramine","Fluoxetine"],a:0,e:"ผู้ป่วยขาด orexin อยู่แล้ว การบล็อก orexin ซ้ำจึงห้ามใช้."},
+{t:"p",q:"ยากลุ่มใดเพิ่มทั้ง NREM ระยะ 3 และ REM sleep ใกล้ธรรมชาติที่สุด?",o:["Dual orexin receptor antagonists","Benzodiazepine","Antihistamine","Zolpidem"],a:0,e:"Benzodiazepine ลดทั้งสอง antihistamine ลด REM."},
+{t:"p",q:"ผู้ป่วยนอนไม่หลับร่วมกับซึมเศร้า ต้องการยา และต้องหลีกเลี่ยงยาที่ทำให้น้ำหนักขึ้น ผลข้างเคียงที่จับคู่ถูกต้องคือข้อใด?",o:["Mirtazapine — น้ำหนักเพิ่ม","Zolpidem — ปากแห้ง ปัสสาวะคั่ง","Diphenhydramine — ผีอำ","Melatonin — ติดยา"],a:0,e:"Mirtazapine น้ำหนักเพิ่ม, orthostatic hypotension, QT prolongation. ห้ามร่วม monoamine oxidase inhibitors."},
+{t:"p",q:"ข้อใดถูกต้องเรื่องระยะเวลาใช้ยานอนหลับ?",o:["ใช้ระยะสั้นไม่เกิน 2-4 สัปดาห์ และ benzodiazepine ไม่เกิน 2 สัปดาห์","ใช้ต่อเนื่อง 6 เดือนเป็นมาตรฐาน","ใช้ได้ไม่จำกัดโดยไม่เกิด dependence","Antihistamine ใช้ต่อเนื่อง 3 เดือน"],a:0,e:"ยานอนหลับเกินจำเป็นนำไปสู่การติดยา. Melatonin ใช้ต่อเนื่องได้ถึง 13 สัปดาห์ เพราะไม่ติดยา."}
+];
+var LABEL={c:"เนื้อหา",d:"โรค",p:"ยา"};
+var root=document.getElementById("quizRoot"),st=null;
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function startScreen(){
+  st=null;
+  root.innerHTML='<div class="card"><b>เลือกหมวด</b><div class="q-chips" id="qc">'+
+   [["c","เนื้อหา"],["d","โรค"],["p","ยา"]].map(function(x){var n=Q.filter(function(q){return q.t===x[0]}).length;
+     return '<label><input type="checkbox" value="'+x[0]+'" checked> '+x[1]+' ('+n+' ข้อ)</label>';}).join("")+
+   '</div><div class="q-chips"><label><input type="checkbox" id="qshuf" checked> สลับลำดับข้อ</label></div>'+
+   '<button class="btn" id="qgo">เริ่มทำ</button></div>';
+}
+function begin(list){
+  st={list:shuf(list.map(function(_,i){return i})).map(function(i){return list[i]}),i:0,score:0,wrong:[],done:false};
+  showQ();
+}
+function showQ(){
+  var q=st.list[st.i];
+  if(!q._ord)q._ord=shuf([0,1,2,3]);
+  var pct=Math.round(st.i/st.list.length*100);
+  root.innerHTML='<div class="cap">ข้อ '+(st.i+1)+' / '+st.list.length+' · <span class="tag">'+LABEL[q.t]+'</span> · คะแนน '+st.score+'</div>'+
+   '<div class="bar"><i style="width:'+pct+'%"></i></div><div class="card"><b>'+q.q+'</b></div><div id="opts">'+
+   q._ord.map(function(k,n){return '<button class="opt" data-k="'+k+'">'+String.fromCharCode(65+n)+'. '+q.o[k]+'</button>';}).join("")+'</div><div id="fb"></div>';
+}
+function answer(k){
+  var q=st.list[st.i],ok=(k===q.a);
+  if(ok)st.score++;else st.wrong.push(q);
+  Array.prototype.forEach.call(document.querySelectorAll("#opts .opt"),function(b){
+    var bk=+b.getAttribute("data-k");b.disabled=true;
+    if(bk===q.a){b.classList.add("ok");b.insertAdjacentText("afterbegin","✓ ");}
+    else if(bk===k){b.classList.add("bad");b.insertAdjacentText("afterbegin","✗ ");}
+  });
+  var last=(st.i===st.list.length-1);
+  document.getElementById("fb").innerHTML='<div class="fb"><b>'+(ok?"ถูกต้อง":"ยังไม่ถูก")+'</b> — '+q.e+'</div><button class="btn" id="qnext">'+(last?"ดูผลคะแนน":"ข้อต่อไป")+'</button>';
+  document.getElementById("qnext").focus();
+}
+function result(){
+  var n=st.list.length,pc=Math.round(st.score/n*100);
+  root.innerHTML='<div class="card"><div class="score">'+st.score+' / '+n+' ('+pc+'%)</div><p>'+
+   (pc>=80?"แม่นแล้ว ทบทวนเฉพาะข้อที่ผิด":pc>=50?"ผ่านครึ่งทางแล้ว ลองอ่านแท็บที่ข้อผิดอยู่ใน “หมวด” นั้นอีกรอบ":"อ่านแท็บเนื้อหา/โรค/ยาอีกรอบ แล้วลองทำซ้ำ")+'</p>'+
+   '<button class="btn" id="qredo"'+(st.wrong.length?'':' disabled')+'>ทำเฉพาะข้อที่ผิดซ้ำ ('+st.wrong.length+')</button> <button class="btn alt" id="qrestart">เริ่มใหม่</button></div>'+
+   (st.wrong.length?'<h3>ข้อที่ผิด</h3>'+st.wrong.map(function(q){return '<div class="card"><span class="tag">'+LABEL[q.t]+'</span><p><b>'+q.q+'</b></p><p>คำตอบที่ถูก: '+q.o[q.a]+'</p><p class="cap">'+q.e+'</p></div>';}).join(""):'<p>ตอบถูกทุกข้อ</p>');
+}
+root.addEventListener("click",function(e){
+  var t=e.target;
+  if(t.id==="qgo"){
+    var sel=Array.prototype.map.call(document.querySelectorAll("#qc input:checked"),function(x){return x.value});
+    var list=Q.filter(function(q){return sel.indexOf(q.t)>=0});
+    if(!list.length)return;
+    list.forEach(function(q){delete q._ord});
+    if(document.getElementById("qshuf").checked)begin(list);else{begin(list);st.list=list.slice();showQ();}
+  }else if(t.classList&&t.classList.contains("opt")&&!t.disabled){answer(+t.getAttribute("data-k"));}
+  else if(t.id==="qnext"){if(st.i===st.list.length-1)result();else{st.i++;showQ();window.scrollTo(0,0);}}
+  else if(t.id==="qrestart")startScreen();
+  else if(t.id==="qredo"){var w=st.wrong.slice();w.forEach(function(q){delete q._ord});begin(w);}
+});
+startScreen();
+})();
+</script>
+
+</body></html>
